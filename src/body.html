@@ -1,0 +1,524 @@
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="#monitor" aria-label="The 5% Gate, back to top">
+      <svg class="brand-mark" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="6" fill="var(--ink)"/><rect x="6" y="16" width="14" height="4" rx="1" fill="var(--paper)"/><rect x="6" y="6" width="14" height="8" rx="1" fill="none" stroke="var(--accent-soft)" stroke-width="1.5" stroke-dasharray="2 2"/><line x1="4" y1="15" x2="22" y2="15" stroke="#e0662b" stroke-width="1.6"/></svg>
+      <span class="brand-name">The 5% Gate</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#monitor">Monitor</a>
+      <a href="#queue">Queue</a>
+      <a href="#index">Index</a>
+      <a href="#primer">Primer</a>
+      <a href="#causes">Causes</a>
+      <a href="#attention">Attention</a>
+      <a href="#rates">Rates</a>
+      <a href="#defaults">Defaults</a>
+      <a href="#tape">Loan tape</a>
+      <a href="#ai">AI</a>
+      <a href="#risks">Risks</a>
+      <a href="#outlook">Outlook</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#method">Method</a>
+    </nav>
+    <span class="asof" id="asof"></span>
+  </div>
+</header>
+
+<main>
+<!-- ===================== MONITOR ===================== -->
+<section class="sec hero" id="monitor">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="kicker"><span class="dot"></span><span id="hero-kicker"></span></span>
+        <h1><span class="big" id="hero-req"></span> asked.<br><span class="thin">5% allowed out.</span></h1>
+        <p class="lede" id="hero-line"></p>
+        <div class="gate-fig">
+          <div class="fig-title">Q3 2026 repurchase requests, largest evergreen funds <span class="note">% of shares / NAV</span></div>
+          <div class="legend"><span><i class="sw-paid"></i>Paid (up to the cap)</span><span><i class="sw-queue"></i>Left in the queue</span><span><i class="sw-cap"></i>5% quarterly cap</span></div>
+          <div class="chart" id="c-hero" role="img" aria-label="Horizontal bars of Q3 2026 redemption requests by fund against the 5% cap"></div>
+          <p class="note">Tap or hover a bar for details. Sources in the <a href="#queue">queue tracker</a>.</p>
+        </div>
+      </div>
+      <aside class="dial-card" aria-labelledby="dial-h">
+        <div class="eyebrow">Private Credit Stress Index</div>
+        <h3 id="dial-h">Where the system sits now</h3>
+        <div id="c-dial"></div>
+        <div class="dial-meta"><span id="dial-q"></span><a href="#index">How it is built &rarr;</a></div>
+        <p id="dial-text"></p>
+        <div class="dc" id="dial-comps" aria-label="Component scores, 0-100"></div>
+      </aside>
+    </div>
+
+    <div class="kpis" id="kpis"></div>
+
+    <div class="latest-h">
+      <h3>Latest entries</h3>
+      <a class="note" href="#timeline">Full timeline since 2022 &rarr;</a>
+    </div>
+    <div class="latest" id="latest"></div>
+  </div>
+</section>
+
+<!-- ===================== QUEUE ===================== -->
+<section class="sec" id="queue">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Redemption tracker</div>
+      <h2>The queue, fund by fund</h2>
+      <p class="lede">Semi-liquid private credit funds promise to buy back up to 5% of their shares each quarter. Since the first quarter of 2026, almost every large fund has received two to four times that. The table shows what was asked, and whether the fund paid in full or prorated.</p>
+    </div>
+    <div class="toggles" role="group" aria-label="Filter funds" style="margin-bottom:14px">
+      <button class="tog" id="t-panel" aria-pressed="false" type="button">Index panel only</button>
+      <span class="note">Colour depth = share requested. Hover a cell for the fund's own numbers.</span>
+    </div>
+    <div class="tbl-wrap"><table id="queue-tbl"></table></div>
+
+    <div class="two" style="margin-top:36px">
+      <div class="fig">
+        <div class="fig-title">Average requests per quarter <span class="note">% of NAV</span></div>
+        <div class="legend" id="lg-avg"></div>
+        <div class="chart" id="c-avg" role="img" aria-label="Line chart of average redemption requests per quarter"></div>
+        <p class="note">Panel = the seven flagship evergreen funds tracked above (ADS, BCRED, HLEND, OCIC, ASIF, CCLFX, NHPIF). All seven reported for Q3 2026. Sector average for Q3 from Fitch (13 of 15 funds).</p>
+      </div>
+      <div class="prose">
+        <h3>How to read a request figure</h3>
+        <p>A request percentage overstates how many investors want out. Once a fund starts prorating, a holder who wants to redeem $100 learns to ask for $300, knowing only about a third will be paid. The request number then measures fear of being last as much as the need for cash. Our April report called this an anticipatory run: it builds between quarterly windows rather than in 48 hours.</p>
+        <p>That is why the Q3 figures need care. At BCRED, about $2.3bn of the $4.3bn requested was carried over from Q2. TD Cowen estimates that new Q3 requests roughly halved from Q2.<a class="cite" href="https://www.aol.com/articles/private-credit-roundup-software-marks-140018000.html">[src]</a> The queue is shrinking at the edges. It is still far above what the funds can pay.</p>
+        <p>The cash to pay comes from loan repayments, new subscriptions and credit lines. At Apollo's fund, Q3 subscriptions of about $200m met about $700m of payouts, a net outflow of roughly 3% of NAV.<a class="cite" href="https://altswire.com/apollo-debt-solutions-bdc-q3-redemption-requests-ease-to-14-7-still-nearly-triple-cap/">[src]</a> When repayments slow because exits are frozen, the only remaining sources are asset sales and leverage.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== INDEX ===================== -->
+<section class="sec" id="index">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Stress index</div>
+      <h2>Private Credit Stress Index</h2>
+      <p class="lede">One number, rebuilt each quarter from four public inputs: how much investors ask for, how often they are refused, how many borrowers default, and how expensive money is. It succeeds the LLFI from our April 2026 report, which read <b id="llfi-v"></b> in Q1 2026.</p>
+    </div>
+    <div class="two">
+      <div class="fig">
+        <div class="fig-title">Index by quarter, split by component <span class="note">0-100</span></div>
+        <div class="legend" id="lg-idx"></div>
+        <div class="chart" id="c-idx" role="img" aria-label="Stacked columns of stress index contributions by quarter"></div>
+        <p class="note">Bands: 0-25 calm, 25-50 elevated, 50-75 stressed, 75-100 critical. * Q4 2026 is indicative: redemption inputs are carried from Q3 until the December tenders report; defaults are October, the 10-year is 24 November.</p>
+      </div>
+      <div class="prose">
+        <h3>What moved it</h3>
+        <p id="idx-read"></p>
+        <p>The index rose between the February headlines and today. Media attention fell; the measured stress did not. Redemption pressure eased a little from its Q2 peak, but defaults set new records and the rate component jumped as the 10-year Treasury crossed 5%. Q3 closed at 76.5, just above the critical threshold, mostly because the 10-year ended September at 5.29%. Since then the rate component has given back most of that jump (4.91% on 24 November) and Fitch's default rate slipped to 6.2%, so the indicative Q4 reading is about 72. That is a pause on a high plateau, not a recovery: the redemption inputs will only change when December's tenders report, and the Q3 filings show non-accruals still rising.</p>
+        <p>Why a new version: two LLFI inputs, the CDX basis and the stock of NAV lending, are not published every quarter, so they cannot be updated reliably. Version 2 keeps the LLFI's liquidity core (requests and gate activation) and replaces the rest with series that come out on a fixed schedule. Full formulas are in the <a href="#method">method section</a>.</p>
+      </div>
+    </div>
+    <div class="tbl-wrap" style="margin-top:24px"><table class="comp-tbl" id="comp-tbl"></table></div>
+  </div>
+</section>
+
+<!-- ===================== PRIMER ===================== -->
+<section class="sec" id="primer">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Primer</div>
+      <h2>What private credit is, and why it got so big</h2>
+      <p class="lede">Private credit is lending by investment funds, not banks, directly to companies. The loan is negotiated privately, held to maturity and never traded on an exchange. Most borrowers are mid-sized firms owned by private equity sponsors.</p>
+    </div>
+
+    <div class="flow" aria-label="Diagram of money flowing from investors through vehicles to borrowers">
+      <div class="flow-col">
+        <div class="flow-h">Who puts money in</div>
+        <div class="box"><b>Pension funds, endowments</b><span>Long-horizon, locked-up capital</span></div>
+        <div class="box"><b>Life insurers</b><span>~$1tn of US insurers' assets; many tied to alternative managers</span></div>
+        <div class="box hot"><b>Wealthy individuals</b><span>~13% of US AUM (FSB), sold through private banks and advisers</span></div>
+      </div>
+      <div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h15M13 6l6 6-6 6"/></svg></div>
+      <div class="flow-col">
+        <div class="flow-h">Through which vehicle</div>
+        <div class="box"><b>Closed-end drawdown funds</b><span>Capital locked for 7-10 years. No run risk.</span></div>
+        <div class="box"><b>Listed BDCs</b><span>Trade on an exchange daily, often below NAV. Price discovery, no redemptions.</span></div>
+        <div class="box hot"><b>Non-traded BDCs and interval funds</b><span>Buy back up to 5% a quarter at NAV. This is where the gate lives.</span></div>
+      </div>
+      <div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h15M13 6l6 6-6 6"/></svg></div>
+      <div class="flow-col">
+        <div class="flow-h">Lent to whom</div>
+        <div class="box"><b>Sponsor-backed middle market</b><span>~75% with EBITDA under $100m; ~44% rated around single-B</span></div>
+        <div class="box"><b>Software and tech</b><span>~25% of BDC portfolios, the largest single sector</span></div>
+        <div class="box"><b>Asset-based finance, data centres</b><span>Receivables, equipment, AI infrastructure</span></div>
+      </div>
+      <div class="flow-bank"><b>Leverage underneath:</b> banks lend to the funds through subscription lines, portfolio (back-leverage) facilities and NAV loans. Bank commitments to non-bank financial firms reached $2.6tn at end-2025 and more than $2.8tn by mid-2026; private equity, BDCs and private credit are the largest slice, about a quarter.<a class="cite" href="https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf">[src]</a></div>
+    </div>
+    <p class="note" style="margin-top:10px">Figures: <a href="https://www.fsb.org/2026/05/report-on-vulnerabilities-in-private-credit/">FSB (May 2026)</a>, <a href="https://capstonedc.com/insights/insurers-increasing-exposure-to-private-credit-attracts-regulators-scrutiny/">Capstone</a>, <a href="https://alternativecreditinvestor.com/2026/04/07/moodys-downgrades-outlook-for-400bn-bdc-sector-amid-redemption-pressures/">Moody's via ACI</a>.</p>
+
+    <div class="two" style="margin-top:44px">
+      <div class="prose">
+        <h3>The typical loan</h3>
+        <p>Senior secured, floating rate (SOFR plus roughly 5 to 6 percentage points), five to seven years, with one lender or a small club. Borrowers typically carry 5-6x debt to EBITDA, against about 4x for broadly syndicated leveraged loans; stripping out EBITDA "add-backs", the FSB estimates true leverage can approach 7x.<a class="cite" href="https://www.fsb.org/2026/05/report-on-vulnerabilities-in-private-credit/">[src]</a> With SOFR near 3.9% today, a typical coupon is 9-10%.</p>
+        <h3>Why it grew</h3>
+        <ul>
+          <li><strong>Bank regulation after 2008.</strong> Higher capital charges and the 2013 US leveraged-lending guidance pushed risky corporate lending out of banks.</li>
+          <li><strong>A decade of near-zero rates.</strong> A floating 7-10% yield with low reported volatility was scarce and easy to sell.</li>
+          <li><strong>What sponsors wanted.</strong> Private equity paid for speed, certainty and confidentiality instead of the cheapest syndicated price.</li>
+          <li><strong>Insurance balance sheets.</strong> Life insurers linked to alternative managers needed long-dated assets with extra yield.</li>
+          <li><strong>The wealth channel.</strong> Semi-liquid vehicles grew from about $200bn in early 2022 to about $500bn by Q3 2025.<a class="cite" href="https://fortune.com/2026/03/14/private-credit-meltdown-how-wall-streets-blackstone-kkr-apollo-ares-blue-owl-investment-craze-panic/">[src]</a> Retail money became the marginal buyer, and in 2026 the marginal seller.</li>
+        </ul>
+      </div>
+      <div class="fig">
+        <div class="fig-title">How big is it? It depends on the definition <span class="note">$ trillion</span></div>
+        <div class="chart" id="c-size" role="img" aria-label="Bar chart of private credit market size estimates by source"></div>
+        <p class="note">The FSB notes there is no harmonised definition of private credit. Broad measures add asset-based finance and undrawn commitments.</p>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top:36px"><b>The 5% rule.</b> A non-traded BDC or interval fund offers to buy back up to 5% of its shares each quarter, usually at NAV. If requests exceed the limit, every requester is paid pro rata. The limit exists to protect investors who stay: without it, a fund would have to sell loans quickly at a discount to pay those who leave. Marketing material often calls this "quarterly liquidity". The prospectus calls it a discretionary tender offer.</div>
+  </div>
+</section>
+
+<!-- ===================== CAUSES ===================== -->
+<section class="sec" id="causes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Why it cracked</div>
+      <h2>Eight reasons the problems surfaced</h2>
+      <p class="lede">No single shock broke private credit. Several slow-moving weaknesses met at once in late 2025, and the retail wrapper made them visible.</p>
+    </div>
+    <div class="causes">
+      <div class="cause"><span class="tag">Rates</span><h3>Floating rates cut both ways</h3><p>A 2021 loan at 5.5x leverage and a 5.5% spread paid about 6% when SOFR was near zero: interest cover of about 3x. At 2023 rates the coupon approached 11% and cover fell toward 1.7x. The 2024-25 cuts helped only partly, and in September 2026 the Fed started hiking again.</p></div>
+      <div class="cause"><span class="tag">Vintage</span><h3>The 2021-22 loans were written at the top</h3><p>Record valuations, high leverage and generous EBITDA add-backs. Those loans now face refinancing at much higher base rates, with private equity exits still slow.</p></div>
+      <div class="cause"><span class="tag">Deferral</span><h3>Extend and pay in kind</h3><p>Stress was postponed rather than resolved. Fitch counts payment-in-kind deferrals in 49% of defaults over the year to October and distressed maturity extensions in 38%.<a class="cite" href="https://www.abfjournal.com/fitch-private-credit-default-rate-eases-to-6-2-in-october/">[src]</a> About 12% of loans pay some interest in kind (FSB).</p></div>
+      <div class="cause"><span class="tag">Marks</span><h3>Valuations lag reality</h3><p>Loans are marked to models each quarter. In 2025 listed BDC share prices fell while non-traded funds holding similar loans reported steady NAVs and positive returns. BlackRock TCP moved loans from near par to deep discounts in one step (NAV -19%, January 2026).</p></div>
+      <div class="cause"><span class="tag">Liquidity</span><h3>Illiquid loans in a quarterly wrapper</h3><p>Five-to-seven-year loans sold to individuals with a quarterly exit. In Q1 2026, for the first time, accepted redemptions exceeded new money into these vehicles.<a class="cite" href="https://www.federalreserve.gov/publications/files/financial-stability-report-20260508.pdf">[src]</a> BDC fundraising fell 74% year on year in April.</p></div>
+      <div class="cause"><span class="tag">Fraud</span><h3>Collateral that was not there</h3><p>Tricolor, First Brands and the UK's MFS all involved receivables or collateral pledged more than once. Each was small relative to the market, but together they raised the question of what else lenders were not seeing.</p></div>
+      <div class="cause"><span class="tag">AI</span><h3>The largest sector was repriced</h3><p>Software is about a quarter of BDC portfolios. When AI agent tools hit software stocks in February 2026, lenders to those companies were repriced with them. Debt holders carry the downside if a product becomes obsolete and get no upside if it thrives.</p></div>
+      <div class="cause"><span class="tag">Exits</span><h3>Fewer repayments</h3><p>Funds pay redemptions largely from loans being repaid when companies are sold or refinanced. BCRED reports about $2.7bn of repayments a quarter. Slower private equity exits mean less cash to meet the queue.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ATTENTION ===================== -->
+<section class="sec" id="attention">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">The attention cycle</div>
+      <h2>Why everyone talked about it in February, and why it went quiet</h2>
+    </div>
+    <div class="two">
+      <div class="prose">
+        <h3>January and February: a story with a plot</h3>
+        <p>Within six weeks, five separate events landed: BlackRock TCP's 19% markdown, fraud charges against First Brands' founders, the AI-driven software sell-off, Blue Owl ending quarterly liquidity at OBDC II, and the collapse of a UK lender. Each was easy to explain. Listed alternative managers lost about $265bn of market value from their highs, so there was a daily scoreboard.<a class="cite" href="https://fortune.com/2026/03/14/private-credit-meltdown-how-wall-streets-blackstone-kkr-apollo-ares-blue-owl-investment-craze-panic/">[src]</a> There was a phrase ("cockroaches"), a precedent (BREIT's gate in 2022) and a sympathetic victim (the retail investor who could not get out).</p>
+        <h3>Since March: crowded out, and slower</h3>
+        <ul>
+          <li><strong>Bigger shocks arrived.</strong> The Iran war began on 28 February. Oil reached $118, inflation returned to 3.4%, the 10-year Treasury passed 5% and the Fed hiked for the first time since 2023. These move every asset price. Private credit became one symptom among many.</li>
+          <li><strong>A queue is not a crash.</strong> Caps are contractual and orderly. Stress arrives once a quarter, on a known date, with no single day of collapse. "Fund caps withdrawals at 5% again" became routine copy.</li>
+          <li><strong>Some reassuring evidence.</strong> Blue Owl sold loans at 99.7% of par. Q2 results showed stabilisation. Managers put in their own capital (about $400m at BCRED in Q1, $300m from KKR into FS KKR). Software defaults fell to 0.6%.</li>
+          <li><strong>Higher rates help lender income for now.</strong> Floating-rate portfolios earn more when SOFR rises, so most distributions have held, which keeps income investors calm.</li>
+        </ul>
+        <p>None of this means the problem is solved. On most measures, the system is under more strain now than in February.</p>
+      </div>
+      <div>
+        <div class="tbl-wrap">
+          <table class="cmp">
+            <thead><tr><th>Measure</th><th>February 2026</th><th>November 2026</th><th>Stress</th></tr></thead>
+            <tbody>
+              <tr><td>Fitch default rate (TTM)</td><td class="num">5.8% (Jan)</td><td class="num">6.2% (Oct)</td><td class="arrow-up">&uarr;</td></tr>
+              <tr><td>Flagship funds prorating</td><td class="num">None yet</td><td class="num">7 of 7 (Q3)</td><td class="arrow-up">&uarr;</td></tr>
+              <tr><td>Average requests, non-traded BDCs</td><td class="num">4.6% (Q4)</td><td class="num">9.8% (Q3)</td><td class="arrow-up">&uarr;</td></tr>
+              <tr><td>Secondary bid for fund shares</td><td class="num">n/a</td><td class="num">70-85c; OBDC 77c</td><td class="arrow-up">&uarr;</td></tr>
+              <tr><td>BDC fundraising, year on year</td><td class="num">Slowing</td><td class="num">-74% (Apr)</td><td class="arrow-up">&uarr;</td></tr>
+              <tr><td>10-year Treasury</td><td class="num">3.97% (27 Feb)</td><td class="num" id="cmp-ust">4.91% (24 Nov)</td><td class="arrow-up">&uarr;</td></tr>
+              <tr><td>Fed direction</td><td class="num">Cuts expected</td><td class="num">Hiked; Dec hike priced</td><td class="arrow-up">&uarr;</td></tr>
+              <tr><td>Stress index (PCSI)</td><td class="num" id="cmp-idx-a"></td><td class="num" id="cmp-idx-b"></td><td class="arrow-up">&uarr;</td></tr>
+              <tr><td>Public high-yield spread</td><td class="num">Tight</td><td class="num" id="cmp-hy">3.63% (23 Nov)</td><td class="arrow-up">&uarr;</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note" style="margin-top:8px">Sources in the timeline entries for each date. Public spreads keep widening (2.68% in mid-September, 3.63% by 23 November) but remain far from crisis levels: bond markets are not yet pricing contagion. The 10-year has eased from its October peak, which is why that row improved without the system healing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== RATES ===================== -->
+<section class="sec" id="rates">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Rates and yields</div>
+      <h2>What a 5% Treasury yield does to private credit</h2>
+      <p class="lede">Higher rates help private credit funds and hurt their borrowers at the same time. Which effect wins depends on how long rates stay high and whether earnings hold up.</p>
+    </div>
+    <div class="fig">
+      <div class="fig-title">Fed funds rate and the 10-year Treasury yield <span class="note" id="rates-to">%, 2022 to 24 Nov 2026</span></div>
+      <div class="legend" id="lg-rates"></div>
+      <div class="chart" id="c-rates" role="img" aria-label="Line chart of the Fed funds upper bound and 10-year Treasury yield"></div>
+      <p class="note">Fed funds: upper bound of the target range. 10-year: US Treasury par yield at month or quarter end and selected dates.</p>
+    </div>
+
+    <div class="two" style="margin-top:36px">
+      <div class="prose">
+        <h3>For lenders: more income, for now</h3>
+        <p>About 96% of a fund like Apollo's is floating rate.<a class="cite" href="https://altswire.com/apollo-debt-solutions-bdc-q3-redemption-requests-ease-to-14-7-still-nearly-triple-cap/">[src]</a> Each rise in SOFR passes straight into interest income. The 2025 cuts squeezed BDC earnings and led to dividend cuts; September's hike reverses some of that.</p>
+        <h3>For borrowers: less room to pay</h3>
+        <p>At 5.5x leverage, each 100bp on SOFR removes about 0.2x of interest cover. Borrowers already near 1x switch to paying in kind, which keeps the loan "performing" while the debt grows. That is how rate pressure shows up as shadow defaults before it shows up as real ones.</p>
+        <h3>For investors: the premium has narrowed</h3>
+        <p>Public high-yield bonds yield about 8.4%, with daily liquidity.<a class="cite" href="https://fred.stlouisfed.org/series/BAMLH0A0HYM2EY">[src]</a> Non-traded BDCs distribute about 9-10%. That gap of roughly 1-2 points is all the investor earns for accepting gates, model marks and a 5% quarterly exit. When a 10-year Treasury pays more than 5%, fewer new investors take that trade, and inflows are what fund the redemptions.</p>
+        <h3>For the equity cushion</h3>
+        <p>Higher long rates lower the value of the private equity-owned companies behind the loans. Loan-to-value ratios near 40% look safe until enterprise values fall. They also slow exits, and fewer exits mean fewer repayments.</p>
+        <h3>Why cuts are not a cure</h3>
+        <p>Cuts help borrowers but reduce fund income. The worst mix for private credit is the one it faces now: rates rising because of energy inflation while the earnings of consumer and industrial borrowers fall. Fitch's default rates for industrials and manufacturing (9.8%) and retail (9.7%) are already near 10%.</p>
+      </div>
+      <div>
+        <div class="calc" id="calc">
+          <div>
+            <div class="fig-title" style="margin-bottom:12px">Interest cover calculator</div>
+            <div class="ctrl"><label for="r-sofr">SOFR <output id="o-sofr"></output></label><input id="r-sofr" type="range" min="0" max="6" step="0.05" value="3.9"></div>
+            <div class="ctrl"><label for="r-spread">Loan spread <output id="o-spread"></output></label><input id="r-spread" type="range" min="3" max="8" step="0.25" value="5.5"></div>
+            <div class="ctrl"><label for="r-lev">Debt / EBITDA <output id="o-lev"></output></label><input id="r-lev" type="range" min="3" max="8" step="0.25" value="5.5"></div>
+            <div class="ctrl"><label for="r-shock">EBITDA change <output id="o-shock"></output></label><input id="r-shock" type="range" min="-40" max="20" step="1" value="0"></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <button class="btn" type="button" data-preset="2021">2021 vintage</button>
+              <button class="btn" type="button" data-preset="2023">2023 peak</button>
+              <button class="btn" type="button" data-preset="now">Today</button>
+              <button class="btn" type="button" data-preset="stress">Double squeeze</button>
+            </div>
+          </div>
+          <div class="icr-out">
+            <div class="note">EBITDA / cash interest</div>
+            <div class="icr-big" id="icr-v"></div>
+            <div id="icr-pill"></div>
+            <div class="calc-rows">
+              <div><span>All-in coupon</span><span id="icr-coupon"></span></div>
+              <div><span>Interest as % of EBITDA</span><span id="icr-share"></span></div>
+              <div><span>Cover after +25bp hike</span><span id="icr-25"></span></div>
+              <div><span>EBITDA drop to reach 1.0x</span><span id="icr-head"></span></div>
+            </div>
+            <p class="note">Simplified: ignores amortisation, hedging and taxes. Typical private credit terms from FSB (May 2026).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DEFAULTS ===================== -->
+<section class="sec" id="defaults">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Defaults</div>
+      <h2>1%, 2.4% or 6.2%: what counts as a default</h2>
+      <p class="lede">The official indices say default rates are low. Measures that count extensions and payment-in-kind deferrals are more than twice as high. The gap is the clearest sign of stress being postponed.</p>
+    </div>
+    <div class="two">
+      <div class="fig">
+        <div class="fig-title">Two default measures for the same market <span class="note">%</span></div>
+        <div class="legend" id="lg-def"></div>
+        <div class="chart" id="c-def" role="img" aria-label="Line chart comparing Fitch and Proskauer private credit default rates"></div>
+        <p class="note">Fitch: trailing 12-month rate on privately monitored ratings, including distressed extensions and PIK deferrals. Proskauer: quarterly index of 746 senior loans ($205.7bn), payment and bankruptcy defaults.</p>
+      </div>
+      <div>
+        <div class="measures">
+          <div class="measure"><div class="n">FSB, outright</div><div class="v">~1%</div><div class="d">Missed payments and bankruptcies only</div><a class="note" href="https://www.fsb.org/2026/05/report-on-vulnerabilities-in-private-credit/">FSB, May 2026</a></div>
+          <div class="measure"><div class="n">KBRA DLD</div><div class="v">2.3%</div><div class="d">Trailing 12m, ~3,000 issuers; forecast 3.5% by end-2026</div><a class="note" href="https://www.privateequitywire.co.uk/private-credit-default-rates-return-to-peak-levels-says-kbra/">PE Wire, Jun 2026</a></div>
+          <div class="measure"><div class="n">Proskauer</div><div class="v">2.41%</div><div class="d">Q3 2026, a second quarterly decline (2.51% in Q2)</div><a class="note" href="https://www.proskauer.com/report/proskauers-private-credit-default-index-reveals-rate-of-241-for-q3-2026">Proskauer</a></div>
+          <div class="measure"><div class="n">BDC non-accruals</div><div class="v">2.0%</div><div class="d">Of debt at cost, 25 BDCs at 30 Sep (our loan tape); 1.1% at fair value. Up at 19 of 25 funds since June</div><a class="note" href="#tape">Loan tape</a></div>
+          <div class="measure"><div class="n">FSB, incl. selective</div><div class="v">~5%</div><div class="d">Adds distressed exchanges and restructurings</div><a class="note" href="https://www.fsb.org/2026/05/report-on-vulnerabilities-in-private-credit/">FSB, May 2026</a></div>
+          <div class="measure"><div class="n">Fitch PCDR</div><div class="v">6.2%</div><div class="d">Oct 2026, after a 6.3% record in Sept. Borrowers under $25m EBITDA 10.7%; software 0.6%</div><a class="note" href="https://www.abfjournal.com/fitch-private-credit-default-rate-eases-to-6-2-in-october/">ABF Journal</a></div>
+        </div>
+        <div class="prose" style="margin-top:22px">
+          <p>These numbers measure different things: different samples (large or small borrowers), different events (a missed payment versus an agreed extension) and different weights (by count or by dollar). None is wrong. The direction is what matters: measures that count negotiated distress are at or near records, while the narrow payment-default measures have edged down for two quarters. Stress is resolved by deferring it, and it sits in small borrowers and old-economy sectors hit by tariffs and energy costs, not in software.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== LOAN TAPE ===================== -->
+<section class="sec" id="tape">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Loan-level evidence</div>
+      <h2>Inside the loan books</h2>
+      <p class="lede" id="lt-lede"></p>
+    </div>
+    <div class="kpis lt-kpis" id="lt-kpis"></div>
+
+    <div class="two" style="margin-top:40px">
+      <div class="prose">
+        <h3>1. Managers mostly agree on marks</h3>
+        <p id="lt-f1"></p>
+        <h3>2. They disagree where it matters</h3>
+        <p id="lt-f2"></p>
+        <h3>3. Non-traded funds do not mark the same loans higher</h3>
+        <p id="lt-f3"></p>
+        <p>This cuts against a common claim about non-traded funds. It does not prove the marks are right. A cross-lender test can only catch a fund that is out of line with its peers; it cannot catch a whole market that marks too high together. Secondary bids of 70-85 cents for fund shares and listed BDCs trading below NAV say that outside buyers think it might.</p>
+        <h3>4. Interest paid in kind, still marked near par</h3>
+        <p id="lt-f4"></p>
+        <h3>5. Same borrower, different answer on non-accrual</h3>
+        <p id="lt-f5"></p>
+        <h3>6. What changed between June and September 2026</h3>
+        <p>Non-accruals rose at 19 of the 25 funds between the June and September filings, to 2.0% of debt at cost across the sample. The largest stressed exposures are now Blackstone names: Navigator (about $850m across BCRED and BXSL) went from 76 to 70 cents and onto non-accrual; Discovery Education (about $810m) from 75 to 70, also on non-accrual. Medallia left the list: after the June recapitalisation its lenders hold new loans at par plus equity. BlackRock TCP sold half its book to Pantheon in August; the loans it kept average 79 cents, with 17% of debt cost on non-accrual. The gap between managers on troubled borrowers widened (median 7.8 points, from 5.0), while on healthy loans it stayed at half a point.</p>
+      </div>
+      <div>
+        <div class="fig">
+          <div class="fig-title">Where the marks sit <span class="note">% of principal by mark, <span class="lt-nf">25</span> funds</span></div>
+          <div class="chart" id="c-hist" role="img" aria-label="Histogram of loan marks weighted by principal"></div>
+          <p class="note">Mark = fair value / principal x 100. Senior and junior debt, USD, funded, principal of $0.1m or more.</p>
+        </div>
+        <div class="fig">
+          <div class="fig-title">Does a fund mark above or below other managers? <span class="note">points, same borrowers</span></div>
+          <div class="chart" id="c-peers" role="img" aria-label="Bar chart of each fund's average mark difference against other managers"></div>
+          <p class="note">Par-weighted average of (fund mark minus median of other managers) on senior debt held by 3+ managers. Solid = listed BDC, hatched = non-traded.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="lt-h">Same borrower, different marks</h3>
+    <p class="note" style="margin-bottom:12px">Largest gaps between managers. NA = on non-accrual at that fund. † = fund does not disclose lien in its filing; compared only where no holder reports a junior tranche. Gaps can reflect different tranches of the same borrower.</p>
+    <div class="tbl-wrap"><table id="lt-disp"></table></div>
+
+    <h3 class="lt-h">The biggest stressed borrowers across the <span class="lt-nf">25</span> funds</h3>
+    <p class="note" style="margin-bottom:12px">Marked at or below 80 by any lender, or on non-accrual anywhere. Senior debt principal held across all funds.</p>
+    <div class="tbl-wrap"><table id="lt-stress"></table></div>
+
+    <h3 class="lt-h">Fund by fund</h3>
+    <p class="note" style="margin-bottom:12px">Click a column header to sort. Rates are shares of debt principal, except non-accrual (share of debt cost).</p>
+    <div class="tbl-wrap"><table id="lt-funds"></table></div>
+
+    <div class="two" style="margin-top:36px">
+      <div class="prose">
+        <h3>How this was built</h3>
+        <p>Every BDC files its schedule of investments with the SEC in machine-readable XBRL. We downloaded the 10-Q (10-K at fiscal year-ends) for the period ended <span id="lt-period">30 September 2026</span> for <span id="lt-mix">15 listed and 10 non-traded BDCs</span> (funds that had not yet filed for that date are left out), and read each investment line: principal, cost, fair value, spread, payment-in-kind terms and the footnotes that flag non-accrual status. Borrower names were matched across funds after removing punctuation and legal suffixes. Fund-of-loans vehicles (joint ventures, senior loan funds) are not counted as borrowers.</p>
+        <p><strong>Limits.</strong> Names can be matched wrongly. Five funds (BCRED, BXSL, HLEND, FSK, KFIT) do not tag lien seniority, so their positions are compared only where no junior tranche exists. Different tranches of one borrower can carry different marks for good reasons. The full dataset, with every row and its original identifier, is in the Excel workbook: <a href="BDC_Loan_Tape.xlsx" download>download BDC_Loan_Tape.xlsx</a>.</p>
+      </div>
+      <div>
+        <div class="fig-title" style="margin-bottom:10px">Check against published figures</div>
+        <div class="tbl-wrap"><table id="lt-val"></table></div>
+        <p class="note" style="margin-top:8px">Published figures from the funds' Q3 earnings releases. Ours cover debt only, so cost-based rates run higher where a fund also holds equity or JV stakes; fair-value rates line up closely.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== AI ===================== -->
+<section class="sec" id="ai">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">AI and private credit</div>
+      <h2>Three ways AI reaches private credit</h2>
+      <p class="lede">AI hit private credit first as a threat to software borrowers. The larger long-run exposures may be the lending that funds AI infrastructure, and the effect of AI borrowing on interest rates.</p>
+    </div>
+    <div class="causes">
+      <div class="cause"><span class="tag">1. Software borrowers</span><h3>A slow-burn exposure</h3><p>Software is about 25% of BDC portfolios and more than 30% in some funds. MSCI estimated 6-8% write-downs for software portfolios after the February sell-off.<a class="cite" href="https://www.msci.com/research-and-insights/blog-post/run-risk-or-rational-repricing-private-credits-software-stress-test">[src]</a> Defaults are still low (0.6% in October per Fitch) because subscription revenue decays slowly. The test comes at refinancing: Moody's notes software maturities rise sharply in 2028-29. Watch revenue retention, churn and add-backs, not default counts.</p></div>
+      <div class="cause"><span class="tag">2. AI infrastructure</span><h3>Private credit as the data-centre lender</h3><p>Morgan Stanley sees an ~$800bn private credit opportunity in data centres through 2028 and $570bn of AI-related debt in 2026 alone.<a class="cite" href="https://www.forbes.com/sites/robertszczerba/2026/07/17/bond-investors-push-back-as-ai-debt-heads-toward-570-billion/">[src]</a> Deals like Meta's $27bn Hyperion joint venture (80% Blue Owl) move leverage off the tech giant's balance sheet into private vehicles. The risks: few tenants, long leases on buildings full of short-lived chips, and circular financing between AI firms, their suppliers and their customers. In November credit markets began to price that risk: CoreWeave's five-year CDS reached a record 13.1% and its 2031 bond fell to 77 cents (24 November).<a class="cite" href="https://stockanalysis.com/news/ai-debt-insurance-costs-hit-records/">[src]</a></p></div>
+      <div class="cause"><span class="tag">3. The rate channel</span><h3>AI borrowing pushes yields up</h3><p>Bloomberg lists massive corporate borrowing to fund AI spending among the drivers of the 10-year Treasury's rise above 5%.<a class="cite" href="https://www.bloomberg.com/news/articles/2026-09-15/us-10-year-treasury-yields-rise-to-highest-level-since-2007">[src]</a> Order books for hyperscaler bonds were covered about 5x in February and under 2x by July. Through higher rates, the AI build-out raises funding costs for every private credit borrower, AI-related or not.</p></div>
+      <div class="cause"><span class="tag">The asymmetry</span><h3>Lenders own the downside</h3><p>If a software company uses AI to grow, equity holders capture the gain and the lender gets par. If AI makes the product obsolete, the loss falls mostly on debt. Data-centre lending has the same shape: fixed upside, exposure to the value of the building and chips if the tenant leaves. For how circular AI financing works, see the <a href="https://ai-circular-economy.com/#bubble-index">AI Circular Economy map</a>.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== RISKS ===================== -->
+<section class="sec" id="risks">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">What could break it</div>
+      <h2>How a queue could become a crisis</h2>
+      <p class="lede">Each step below already happens somewhere in the system. A crisis needs them to happen together, and in sequence, fast enough that caps, repayments and new money cannot absorb them. We are at steps 3 to 5 today.</p>
+    </div>
+    <ol class="chain">
+      <li><b>Operating shock</b><span>Oil, tariffs, AI disruption or higher rates cut borrower EBITDA.</span></li>
+      <li><b>Deferral</b><span>Borrowers switch to PIK or extend maturities. Loans still count as performing.</span></li>
+      <li class="where"><b>Prices diverge</b><span>Listed BDCs and secondary bids fall below NAV. Marks lag.</span></li>
+      <li class="where"><b>Redemptions</b><span>Investors see the gap and ask to leave. Proration teaches them to over-ask.</span></li>
+      <li class="where"><b>Funding the exit</b><span>Funds pay 5% from repayments, inflows and credit lines. Shortfalls mean selling loans or borrowing.</span></li>
+      <li><b>Comparables</b><span>Loans sold under pressure become price references. Marks fall across every fund holding them.</span></li>
+      <li><b>Deleveraging</b><span>Banks cut advance rates, NAV lenders call margin, insurers face rating challenges. Forced sales spread.</span></li>
+    </ol>
+
+    <div class="sec-head" style="margin-top:56px;margin-bottom:18px">
+      <h3 style="font-size:24px">Watchlist: the signals that would matter most</h3>
+      <p class="lede" style="font-size:17px">Status reflects the latest reading against a trigger set in advance. Alert means the trigger is met or close.</p>
+    </div>
+    <div class="tbl-wrap"><table class="watch" id="watch-tbl"></table></div>
+  </div>
+</section>
+
+<!-- ===================== OUTLOOK ===================== -->
+<section class="sec" id="outlook">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Outlook, next 12 months</div>
+      <h2>Four scenarios</h2>
+      <p class="lede">Probabilities are our judgement, not model output. They will be revised as Q4 tender results, default data and Fed decisions arrive.</p>
+    </div>
+    <div class="scen" id="scen"></div>
+    <div class="prose" style="margin-top:34px">
+      <h3>What to expect next</h3>
+      <ul>
+        <li><strong>FOMC, 8-9 December.</strong> After October's 0.4% CPI print, futures price about an 85% chance of a 25bp hike to 4.00-4.25%; Governor Waller has said 50bp should be considered. A hike lifts fund income but pushes more borrowers toward PIK.</li>
+        <li><strong>Q4 tender results (December to early January).</strong> BCRED's offer closes 1 December, Ares' ASIF on 18 December; Blue Owl and Apollo usually report in early January. The test: whether new requests, not resubmissions, keep falling after a year of proration.</li>
+        <li><strong>Default data.</strong> Fitch's November rate is due mid-December; Proskauer's Q4 index in late January. A second monthly decline would support the slow-grind case; a jump in small-borrower defaults (already 10.7%) would not.</li>
+        <li><strong>AI credit.</strong> CoreWeave's CDS at 13% and its bonds near 77 cents put a market price on data-centre risk. Watch whether lenders to AI infrastructure start marking those loans down in year-end valuations.</li>
+        <li><strong>Year-end audits and leverage on fund stakes.</strong> December valuations are the first full audit cycle under the SEC's 28 September statement; Metrics' frozen funds in Australia still await KPMG. New York's pension is weighing a $4bn CFO on its private credit fund stakes: if such deals clear, they provide liquidity, but they add leverage on top of fund leverage.</li>
+      </ul>
+      <p>The central case is a long, managed deleveraging rather than a sudden break. Private credit's structure was designed to prevent a bank-style run, and so far it has: the gates held. The cost is that stress is released slowly, through lower returns and trapped capital, and that the true value of the loans is discovered late. The question for 2027 is whether rates and the economy give funds time to work through their queues.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TIMELINE ===================== -->
+<section class="sec" id="timeline">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Timeline</div>
+      <h2>Every entry since 2022</h2>
+      <p class="lede">Filled markers are turning points. Filter by theme or search. Each entry links to its sources.</p>
+    </div>
+    <div class="tl-ctrl">
+      <div class="toggles" id="tl-cats" role="group" aria-label="Filter by theme"></div>
+      <input type="search" id="tl-q" placeholder="Search entries" aria-label="Search timeline">
+      <span class="count" id="tl-count"></span>
+    </div>
+    <div id="tl"></div>
+  </div>
+</section>
+
+<!-- ===================== METHOD ===================== -->
+<section class="sec" id="method">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Method and sources</div>
+      <h2>How this monitor is built</h2>
+    </div>
+    <div class="two">
+      <div class="prose">
+        <h3>The stress index</h3>
+        <p>Each input is scaled to 0-100 between a low anchor (normal conditions) and a high anchor (severe stress), capped at both ends, then weighted:</p>
+        <div class="formula" id="formula"></div>
+        <p><strong>Panel.</strong> The seven largest evergreen private credit vehicles with public quarterly tender data: Apollo Debt Solutions, Blackstone BCRED, HPS HLEND, Blue Owl OCIC, Ares ASIF, Cliffwater CCLFX and Morgan Stanley NHPIF. Before Q1 2026, when fund-level data is sparse, the sector average is used.</p>
+        <p><strong>Anchors and weights are judgement calls.</strong> Redemption pressure and credit stress carry the most weight because they are the closest to realised stress. Moving any single anchor up or down by 20% shifts the latest reading by between <span id="sens"></span> points. A reading near a band boundary should be read with that range in mind: the direction of travel matters more than the band.</p>
+        <p><strong>Limits.</strong> Four inputs cannot capture leverage inside funds, bank exposure or valuation gaps directly; these are tracked in the watchlist instead. Request percentages overstate true demand once proration starts (see the queue section).</p>
+        <h3>Updates</h3>
+        <ul id="upd"></ul>
+        <p class="note">Each update adds new entries to the timeline, fills in the fund tracker, re-scores the index and revises the scenarios where needed. Earlier entries are kept as published.</p>
+      </div>
+      <div class="prose">
+        <h3>About</h3>
+        <p id="about"></p>
+        <p>This page is for research and discussion. It is not investment advice and makes no recommendation on any fund or security. Figures come from public reporting; where sources disagree, the discrepancy is noted.</p>
+      </div>
+    </div>
+    <h3 style="font-size:21px;margin-top:40px">Sources</h3>
+    <p class="note" style="margin:6px 0 16px">Every link cited on this page, deduplicated.</p>
+    <ul class="src-list" id="sources"></ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b style="font-family:var(--f-display);color:var(--ink)">The 5% Gate</b> <span id="foot-ver"></span></div>
+    <div class="note" id="foot-note"></div>
+  </div>
+</footer>
+<div class="tip" id="tip" role="status" aria-live="polite"></div>
