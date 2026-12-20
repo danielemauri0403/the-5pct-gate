@@ -1,0 +1,1367 @@
+{
+  "_note": "One object per event. date YYYY-MM-DD (use -01 with precision 'month' when the day is unknown). cat: redemptions | credit | valuation | policy | macro | ai | markets. weight 1-3 (3 = turning point). Newest events can be appended anywhere; the page sorts by date.",
+  "categories": {
+    "redemptions": "Redemptions & gates",
+    "credit": "Defaults & failures",
+    "valuation": "Marks & valuation",
+    "policy": "Regulators & policy",
+    "macro": "Rates, oil & macro",
+    "ai": "AI & software",
+    "markets": "Markets & funding"
+  },
+  "events": [
+    {
+      "date": "2022-03-16",
+      "cat": "macro",
+      "weight": 2,
+      "title": "Fed starts hiking",
+      "body": "First rate rise of the cycle (to 0.25-0.50%). Floating-rate private loans reprice upward with SOFR, lifting lender income and borrower interest bills together.",
+      "src": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm"
+        }
+      ]
+    },
+    {
+      "date": "2022-12-01",
+      "cat": "redemptions",
+      "weight": 3,
+      "title": "BREIT limits withdrawals",
+      "body": "Blackstone's $125bn real-estate income trust restricts redemptions after requests exceed its 2% monthly / 5% quarterly limits. The template for every semi-liquid gate that followed.",
+      "src": [
+        {
+          "name": "Irish Times",
+          "url": "https://www.irishtimes.com/business/2022/12/02/blackstone-limits-withdrawals-at-125bn-property-fund/"
+        }
+      ]
+    },
+    {
+      "date": "2023-03-10",
+      "cat": "markets",
+      "weight": 2,
+      "title": "Silicon Valley Bank fails",
+      "body": "Regional banks retrench from lending. Direct lenders take share in the middle market, accelerating the post-2008 shift of corporate credit outside the banking system.",
+      "src": [
+        {
+          "name": "FDIC",
+          "url": "https://www.fdic.gov/news/press-releases/2023/pr23016.html"
+        }
+      ]
+    },
+    {
+      "date": "2023-07-26",
+      "cat": "macro",
+      "weight": 2,
+      "title": "Fed funds peak at 5.25-5.50%",
+      "body": "Base rates at a 22-year high. All-in coupons on direct loans reach 11-12%, the peak of the 'golden age' yield pitch to wealth investors.",
+      "src": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm"
+        }
+      ]
+    },
+    {
+      "date": "2024-04-16",
+      "cat": "policy",
+      "weight": 2,
+      "title": "IMF flags private credit risks",
+      "body": "The April 2024 Global Financial Stability Report devotes a chapter to private credit: opacity, valuation lags, layered leverage and interconnections with insurers.",
+      "src": [
+        {
+          "name": "IMF",
+          "url": "https://www.imf.org/en/publications/gfsr/issues/2024/04/16/global-financial-stability-report-april-2024"
+        }
+      ]
+    },
+    {
+      "date": "2024-09-18",
+      "cat": "macro",
+      "weight": 1,
+      "title": "Fed begins cutting",
+      "body": "A 50bp cut starts the easing cycle. Lower SOFR squeezes BDC net investment income and pressures high dividend payouts through 2025.",
+      "src": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm"
+        }
+      ]
+    },
+    {
+      "date": "2025-04-02",
+      "cat": "macro",
+      "weight": 2,
+      "title": "'Liberation Day' tariffs",
+      "body": "Broad US tariffs hit margins at middle-market importers and manufacturers, the borrower base most exposed to cost shocks and least able to pass them on.",
+      "src": [
+        {
+          "name": "MSCI",
+          "url": "https://www.msci.com/research-and-insights/blog-post/run-risk-or-rational-repricing-private-credits-software-stress-test"
+        }
+      ]
+    },
+    {
+      "date": "2025-06-01",
+      "precision": "month",
+      "cat": "markets",
+      "weight": 1,
+      "title": "'Feels like 2006'",
+      "body": "DoubleLine's Jeffrey Gundlach compares private credit enthusiasm to the pre-subprime period; Jamie Dimon suggests the asset class may have peaked.",
+      "src": [
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2025%E2%80%932026_private_credit_crisis"
+        }
+      ]
+    },
+    {
+      "date": "2025-08-07",
+      "cat": "policy",
+      "weight": 2,
+      "title": "Executive order opens 401(k)s to alternatives",
+      "body": "The White House directs regulators to ease access to private assets in defined-contribution plans. The retail channel becomes the growth story for private credit managers.",
+      "src": [
+        {
+          "name": "Q3 Advisors summary",
+          "url": "https://q3adv.com/401k-alternative-assets-executive-order/"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-10",
+      "cat": "credit",
+      "weight": 2,
+      "title": "Tricolor collapses",
+      "body": "Subprime auto lender Tricolor files for Chapter 7 amid alleged double-pledging of collateral. Bank and non-bank lenders take losses.",
+      "src": [
+        {
+          "name": "Cambridge Associates",
+          "url": "https://www.cambridgeassociates.com/insight/do-the-recent-bankruptcies-of-first-brands-and-tricolor-suggest-trouble-ahead-in-private-credit/"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-28",
+      "cat": "credit",
+      "weight": 3,
+      "title": "First Brands files for Chapter 11",
+      "body": "Auto-parts maker with billions in opaque off-balance-sheet receivables and inventory financing. Exposures include Jefferies' Point Bonita fund ($715m), UBS funds (~$500m) and several BDCs.",
+      "src": [
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/First_Brands_Group"
+        },
+        {
+          "name": "BDC Reporter",
+          "url": "https://bdcreporter.com/2025/09/multiple-bdcs-exposure-to-bankrupt-first-brands-corp/"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-14",
+      "cat": "credit",
+      "weight": 3,
+      "title": "Dimon: 'more cockroaches'",
+      "body": "After a $170m Tricolor charge-off, JPMorgan's CEO warns that one bad credit usually signals others. The phrase frames the private credit debate for the next year.",
+      "src": [
+        {
+          "name": "US News / Reuters",
+          "url": "https://money.usnews.com/investing/news/articles/2025-10-14/first-brands-tricolor-collapses-invite-more-scrutiny-but-wall-street-sees-robust-credit-quality"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-16",
+      "cat": "credit",
+      "weight": 2,
+      "title": "Zions and Western Alliance disclose fraud losses",
+      "body": "Loans to non-bank lenders tied to alleged fraud trigger a regional-bank sell-off and a hunt for hidden exposure to non-depository financial institutions (NDFIs).",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2025-10-16/zions-western-alliance-disclose-bad-loans-tied-to-alleged-fraud"
+        }
+      ]
+    },
+    {
+      "date": "2025-10-01",
+      "precision": "month",
+      "cat": "ai",
+      "weight": 1,
+      "title": "Meta's $27bn Hyperion data-centre JV",
+      "body": "Blue Owl takes 80% of the vehicle financing Meta's Louisiana campus. Private credit becomes a main off-balance-sheet funder of AI infrastructure.",
+      "src": [
+        {
+          "name": "Global Data Center Hub",
+          "url": "https://www.globaldatacenterhub.com/p/meta-blue-owls-27b-bet-is-this-the"
+        }
+      ]
+    },
+    {
+      "date": "2025-11-19",
+      "cat": "valuation",
+      "weight": 3,
+      "title": "Blue Owl drops the OBDC II merger",
+      "body": "The plan to fold non-traded OBDC II into listed OBDC would have swapped NAV for shares trading ~20% below NAV. The backlash exposes the gap between private marks and public prices.",
+      "src": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2025/11/19/blue-owl-calls-off-merger-of-its-two-private-credit-funds-after-announcement-rattles-stock-sources-say.html"
+        },
+        {
+          "name": "Mercer Capital",
+          "url": "https://mercercapital.com/insights/posts/2026/public-prices-private-marks-what-bdc-discounts-are-signaling/"
+        }
+      ]
+    },
+    {
+      "date": "2025-12-10",
+      "cat": "macro",
+      "weight": 1,
+      "title": "Third 2025 cut: Fed at 3.50-3.75%",
+      "body": "Markets expect further easing in 2026. The March 2026 dot plot still projects cuts; by September it projects hikes.",
+      "src": [
+        {
+          "name": "Bond Savvy",
+          "url": "https://www.bondsavvy.com/fixed-income-investments-blog/fed-dot-plot"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-08",
+      "cat": "redemptions",
+      "weight": 2,
+      "title": "Q4 redemptions triple",
+      "body": "Non-traded BDC requests reach ~4.6% of NAV versus a 1.6% long-run average. Blue Owl meets all requests, enlarging OTIC's offer to cover 15.4% of shares.",
+      "src": [
+        {
+          "name": "AltsWire",
+          "url": "https://altswire.com/blue-owl-bdcs-complete-share-repurchases-totaling-more-than-1-5-billion/"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-01",
+      "precision": "month",
+      "cat": "valuation",
+      "weight": 3,
+      "title": "BlackRock TCP cuts NAV 19%",
+      "body": "Loans marked near par one quarter earlier are written down in one step, including the bankrupt Renovo Home Partners. 'Par to zero' becomes shorthand for mark risk.",
+      "src": [
+        {
+          "name": "Private Debt Investor",
+          "url": "https://www.privatedebtinvestor.com/blackrock-bdc-marks-down-nav-by-19/"
+        },
+        {
+          "name": "Octus",
+          "url": "https://octus.com/resources/articles/blackrock-tcp-19-nav-reduction-driven-by-loans-previously-marked-near-par/"
+        }
+      ]
+    },
+    {
+      "date": "2026-01-29",
+      "cat": "credit",
+      "weight": 1,
+      "title": "First Brands founders indicted",
+      "body": "Federal fraud charges allege inflated invoices and hidden liabilities used to raise billions from lenders.",
+      "src": [
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/First_Brands_Group"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-03",
+      "cat": "ai",
+      "weight": 3,
+      "title": "AI tools trigger the software sell-off",
+      "body": "Anthropic's new agent tools (released 30 Jan) spark a sell-off in software stocks. Software is ~25% of BDC portfolios, so private credit names follow: the MSCI US listed BDC index falls 11% by 11 March.",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-02-03/legal-software-stocks-plunge-as-anthropic-releases-new-ai-tool"
+        },
+        {
+          "name": "MSCI",
+          "url": "https://www.msci.com/research-and-insights/blog-post/run-risk-or-rational-repricing-private-credits-software-stress-test"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-09",
+      "cat": "ai",
+      "weight": 2,
+      "title": "Software loans below 80 cents",
+      "body": "About 21% of software loans in the leveraged loan index trade below 80 cents; over half of the sector is rated B- or lower.",
+      "src": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/02/09/private-credit-software-firms-fall-ai-fears.html"
+        },
+        {
+          "name": "U.S. Bank",
+          "url": "https://www.usbank.com/investing/financial-perspectives/market-news/private-credit.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-18",
+      "cat": "redemptions",
+      "weight": 3,
+      "title": "Blue Owl ends OBDC II tenders, sells $1.4bn of loans",
+      "body": "Loans sold at 99.7% of par to four pension and insurance buyers. OBDC II replaces quarterly liquidity with capital returns. Blue Owl shares fall sharply.",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-02-18/blue-owl-loan-sale-raises-1-4-billion-for-investor-payouts"
+        },
+        {
+          "name": "AltsWire",
+          "url": "https://altswire.com/blue-owl-sells-1-4b-in-loans-halts-obdc-ii-redemptions-and-shifts-to-capital-returns/"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-20",
+      "cat": "credit",
+      "weight": 2,
+      "title": "UK lender MFS enters administration",
+      "body": "Market Financial Solutions: a ~£930m shortfall and alleged double-pledging. Barclays, Jefferies, Santander, Elliott and Castlelake are among the exposed lenders.",
+      "src": [
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Market_Financial_Solutions"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/05/18/mfs-private-credit-insolvency-banks-failure-collapse-barclays-mortgage.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-28",
+      "cat": "macro",
+      "weight": 3,
+      "title": "Iran war begins",
+      "body": "US-Israeli strikes on Iran; the Strait of Hormuz is closed soon after. Oil, inflation and bond yields replace private credit at the top of the news agenda.",
+      "src": [
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-06",
+      "cat": "redemptions",
+      "weight": 2,
+      "title": "BlackRock's HLEND limits withdrawals",
+      "body": "$1.2bn of requests (9.3%) against a 5% cap on the $26bn fund; $620m paid. In the same stretch FS KKR cuts its dividend by about 31% and listed peers slide.",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-03-06/blackrock-s-26-billion-private-credit-fund-limits-withdrawals"
+        },
+        {
+          "name": "Cobalt Intelligence",
+          "url": "https://blog.cobaltintelligence.com/post/blackrock-blackstone-blue-owl-all-gated-the-same-quarter"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-11",
+      "cat": "markets",
+      "weight": 3,
+      "title": "JPMorgan tightens lending to private credit funds",
+      "body": "After marking down software loans held as collateral, the largest US bank restricts financing to private credit firms. The bank channel starts to act as a brake.",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-03-11/jpmorgan-marks-down-private-credit-portfolios-ft-reports"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-14",
+      "cat": "markets",
+      "weight": 2,
+      "title": "$265bn wiped off alternative managers",
+      "body": "From the September 2025 highs: Blue Owl -66%, Ares and KKR -48%, Blackstone -46%, Apollo -41%.",
+      "src": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/03/14/private-credit-meltdown-how-wall-streets-blackstone-kkr-apollo-ares-blue-owl-investment-craze-panic/"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-24",
+      "cat": "redemptions",
+      "weight": 2,
+      "title": "Apollo and Ares cap; Blackstone pays",
+      "body": "ADS (11.2%) and ASIF (11.6%) prorate at 5%. BCRED meets 7.9% of requests in full by lifting its cap and adding firm capital.",
+      "src": [
+        {
+          "name": "With Intelligence",
+          "url": "https://www.withintelligence.com/insights/apollo-and-ares-cap-redemptions-for-non-traded-bdcs/"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-26",
+      "cat": "redemptions",
+      "weight": 1,
+      "title": "'Trapped' investors wait to pull $5bn",
+      "body": "Bloomberg tallies unmet requests across the capped funds.",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-03-26/trapped-in-private-credit-investors-wait-to-pull-out-5-billion"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-30",
+      "cat": "policy",
+      "weight": 1,
+      "title": "Labor Department proposes 401(k) alternatives rule",
+      "body": "A fiduciary safe harbor for private assets in retirement plans. The push to widen retail access continues through the stress.",
+      "src": [
+        {
+          "name": "US Department of Labor",
+          "url": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20260330"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-31",
+      "cat": "macro",
+      "weight": 2,
+      "title": "Brent peaks at $118",
+      "body": "The largest supply disruption in the history of the oil market, according to the IEA. Energy inflation returns.",
+      "src": [
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Iran_war_fuel_crisis"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-01",
+      "cat": "policy",
+      "weight": 2,
+      "title": "Treasury convenes regulators on private credit",
+      "body": "Agenda: fund-level leverage, rating consistency, offshore reinsurance and insurers' liquidity. Meetings with the NAIC follow in May.",
+      "src": [
+        {
+          "name": "Capstone",
+          "url": "https://capstonedc.com/insights/insurers-increasing-exposure-to-private-credit-attracts-regulators-scrutiny/"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-02",
+      "cat": "redemptions",
+      "weight": 3,
+      "title": "Blue Owl caps OCIC and OTIC",
+      "body": "Requests reach 21.9% at OCIC and 40.7% at the tech-focused OTIC. Both are held to 5%.",
+      "src": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/04/02/blue-owl-private-credit-funds-redemptions-requests.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-07",
+      "cat": "policy",
+      "weight": 2,
+      "title": "Moody's turns negative on BDCs",
+      "body": "Outlook on the ~$400bn sector cut to negative, citing the first net outflows, 7-10% quarterly requests and software concentration (~25% of portfolios).",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-04-07/private-credit-exodus-turns-moody-s-outlook-on-bdcs-to-negative"
+        },
+        {
+          "name": "Alternative Credit Investor",
+          "url": "https://alternativecreditinvestor.com/2026/04/07/moodys-downgrades-outlook-for-400bn-bdc-sector-amid-redemption-pressures/"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-08",
+      "cat": "macro",
+      "weight": 1,
+      "title": "Two-week ceasefire",
+      "body": "The ceasefire soon comes under strain; Hormuz traffic stays far below pre-war levels.",
+      "src": [
+        {
+          "name": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_Iran_war"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-13",
+      "precision": "month",
+      "cat": "markets",
+      "weight": 2,
+      "title": "A CDS index to hedge the managers",
+      "body": "S&P CDX Financials launches with dealer support, giving investors a liquid way to buy protection on large financials, including alternative asset managers.",
+      "src": [
+        {
+          "name": "S&P Dow Jones Indices",
+          "url": "https://www.spglobal.com/spdji/en/documents/education/education-the-cdx-financials-index.pdf"
+        },
+        {
+          "name": "Quiver Quant",
+          "url": "https://www.quiverquant.com/news/Banks+Launch+New+CDS+Index+Targeting+$3+Trillion+Private+Credit+Market"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-27",
+      "cat": "redemptions",
+      "weight": 1,
+      "title": "BofA: requests to peak in Q2",
+      "body": "Forecasts Q2 requests of 15% at ADS, 14% at ASIF, 12% at BCRED and 28.5% at OCIC, easing from Q4 but staying above 5% a year.",
+      "src": [
+        {
+          "name": "PitchBook",
+          "url": "https://pitchbook.com/news/articles/private-credit-bdc-redemption-requests-likely-to-peak-in-q2-2026-bofa"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-06",
+      "cat": "policy",
+      "weight": 3,
+      "title": "FSB report on private credit vulnerabilities",
+      "body": "Global market $1.5-2tn; outright defaults ~1% but ~5% with selective defaults; PIK on ~12% of loans; leverage 5-6x EBITDA; US retail at ~13% of AUM. 'Untested' in a prolonged downturn.",
+      "src": [
+        {
+          "name": "FSB",
+          "url": "https://www.fsb.org/2026/05/report-on-vulnerabilities-in-private-credit/"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-07",
+      "cat": "policy",
+      "weight": 2,
+      "title": "Bessent meets insurance regulators",
+      "body": "Treasury and the NAIC discuss life insurers' ~$1tn of private credit and ratings from smaller agencies. The NAIC can now challenge ratings three or more notches above its own view.",
+      "src": [
+        {
+          "name": "Asset Securitization Report",
+          "url": "https://asreport.americanbanker.com/news/treasury-meets-with-life-insurers-to-discuss-private-credit"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-08",
+      "cat": "policy",
+      "weight": 2,
+      "title": "Fed: redemptions exceed inflows for the first time",
+      "body": "The Financial Stability Report notes Q1 2026 was the first quarter in which accepted redemptions from semi-liquid vehicles exceeded new inflows. 45% of surveyed contacts name private credit as a salient risk.",
+      "src": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20260508.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-26",
+      "cat": "markets",
+      "weight": 2,
+      "title": "BDC fundraising down 74%",
+      "body": "April non-traded BDC sales: $1.6bn, down 74% year on year. The retail inflows that funded redemptions are drying up.",
+      "src": [
+        {
+          "name": "Stanger",
+          "url": "https://www.rastanger.com/news/bdc-fundraising-declines-74-year-over-year-as-credit-pullback-intensifies"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-02",
+      "cat": "redemptions",
+      "weight": 2,
+      "title": "Cliffwater: 17% want out",
+      "body": "The ~$31bn interval fund, whose index is the industry's return benchmark, caps at 5%.",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-06-02/cliffwater-private-credit-fund-stung-by-17-redemption-requests"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-03",
+      "cat": "valuation",
+      "weight": 3,
+      "title": "Prosecutors look at private credit marks",
+      "body": "SDNY (US Attorney Jay Clayton) examines valuation gaps between firms holding the same loans. BlackRock executives were questioned in May.",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-06-03/private-credit-marks-drawing-more-scrutiny-from-sdny-prosecutors"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/private-markets/26/07/60232518/blackrock-private-credit-fund-ceo-departs-during-valuation-probe-mounting-losses"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-04",
+      "cat": "redemptions",
+      "weight": 3,
+      "title": "Blackstone caps BCRED",
+      "body": "Requests of ~10% ($4.5bn) at the largest private credit fund. For the first time BCRED holds to 5% instead of paying everyone.",
+      "src": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/06/04/blackstone-caps-withdrawals-private-credit.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-16",
+      "cat": "credit",
+      "weight": 2,
+      "title": "BDC non-accruals up 40% in a quarter",
+      "body": "$9.98bn, 2.01% of BDC debt investments at Q1 (from 1.45%). Counting loans that any peer lists as non-accrual lifts the rate to 3.24%. KBRA's default index matches its 2023 high.",
+      "src": [
+        {
+          "name": "Octus",
+          "url": "https://octus.com/resources/articles/octus-bdc-weekly-roundup-061626/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-06-16/private-credit-defaults-match-2023-high-in-300-billion-index"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-23",
+      "cat": "redemptions",
+      "weight": 1,
+      "title": "Morgan Stanley caps NHPIF at 11.6%",
+      "body": "Second capped quarter at the $7bn North Haven fund.",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-06-23/morgan-stanley-caps-private-credit-fund-after-11-6-exit-request"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-25",
+      "cat": "redemptions",
+      "weight": 1,
+      "title": "Ares caps ASIF at 14.4%",
+      "body": "~$1.54bn requested; 34.7% of each request paid.",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-06-25/ares-private-credit-fund-caps-redemptions-after-14-seek-to-exit"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-01",
+      "cat": "valuation",
+      "weight": 1,
+      "title": "TCP's CEO departs during valuation probe",
+      "body": "BlackRock TCP Capital's head leaves after the January 19% markdown and a further ~5% cut in May.",
+      "src": [
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/private-markets/26/07/60232518/blackrock-private-credit-fund-ceo-departs-during-valuation-probe-mounting-losses"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-02",
+      "cat": "redemptions",
+      "weight": 2,
+      "title": "$14bn stays trapped",
+      "body": "Q2 requests outpace payouts across capped funds. Blue Owl's OCIC (18.8%) and OTIC (38.1%) ease slightly but remain far above the cap.",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-07-02/private-credit-keeps-14-billion-trapped-in-bid-to-outlast-storm"
+        },
+        {
+          "name": "AltsWire",
+          "url": "https://altswire.com/blue-owl-bdcs-draw-4-7b-in-combined-redemption-requests-as-demand-eases/"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-17",
+      "cat": "ai",
+      "weight": 2,
+      "title": "AI debt heads for $570bn",
+      "body": "Morgan Stanley projects $570bn of AI-related debt in 2026 and an ~$800bn private credit opportunity in data centres through 2028. Order-book coverage on hyperscaler bonds falls from ~5x to under 2x.",
+      "src": [
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/robertszczerba/2026/07/17/bond-investors-push-back-as-ai-debt-heads-toward-570-billion/"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-30",
+      "cat": "credit",
+      "weight": 2,
+      "title": "Fitch private credit default rate: 6.0%",
+      "body": "Trailing 12 months to Q2, up from 5.7%. More than half of default events are maturity extensions; software is the lowest-defaulting sector.",
+      "src": [
+        {
+          "name": "Investment Executive",
+          "url": "https://www.investmentexecutive.com/news/research-and-markets/u-s-private-credit-defaults-rise-fitch-3/"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-07",
+      "cat": "valuation",
+      "weight": 2,
+      "title": "Q2 BDC results: stabilising, not healing",
+      "body": "Ares Capital non-accruals 2.4% at cost; Goldman Sachs BDC 5%; KKR puts $300m into FS KKR; BlackRock TCP sells 48% of its loans to Pantheon, cutting NAV ~10%.",
+      "src": [
+        {
+          "name": "Private Equity Wire",
+          "url": "https://www.privateequitywire.co.uk/private-credit-avoids-worst-case-scenario-as-bdc-results-point-to-stabilisation/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-08-06/fs-kkr-losses-narrow-as-moves-to-stabilize-credit-fund-take-hold"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-27",
+      "cat": "valuation",
+      "weight": 3,
+      "title": "Secondary bids at 70-85 cents",
+      "body": "Third-party tender offers for non-traded BDC shares: ~70c on the dollar for Apollo's fund, ~75c for HPS, ~85c for Ares, versus stated NAV. Most holders prefer to stay in the queue.",
+      "src": [
+        {
+          "name": "Finimize",
+          "url": "https://finimize.com/content/private-credit-investors-are-paying-up-to-exit"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-08-27/private-credit-investors-prefer-to-be-trapped-than-take-26-loss"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-03",
+      "cat": "redemptions",
+      "weight": 2,
+      "title": "BCRED and Cliffwater cap again",
+      "body": "BCRED: $4.3bn (~10%) requested, including ~$2.3bn carried over from Q2. Cliffwater: 16%. TD Cowen estimates new Q3 requests roughly halved from Q2.",
+      "src": [
+        {
+          "name": "AltsWire",
+          "url": "https://altswire.com/bcred-caps-q3-repurchases-at-5-as-requests-hit-4-3b-about-10-of-shares/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-09-03/cliffwater-caps-private-credit-fund-again-after-16-look-to-exit"
+        },
+        {
+          "name": "AOL / Reuters",
+          "url": "https://www.aol.com/articles/private-credit-roundup-software-marks-140018000.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-04",
+      "cat": "redemptions",
+      "weight": 1,
+      "title": "HLEND prorates, BDEBT pays",
+      "body": "HLEND: 11.5% requested, ~43% accepted. BlackRock's smaller BDEBT: 4.6% requested, all paid.",
+      "src": [
+        {
+          "name": "AltsWire",
+          "url": "https://altswire.com/blackrocks-bdebt-clears-5-tender-cap-while-hlend-prorates-again/"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-11",
+      "cat": "macro",
+      "weight": 1,
+      "title": "CPI 3.4%, gasoline +27%",
+      "body": "Headline inflation stays at 3.4% in August; core 2.4%. Energy is the driver.",
+      "src": [
+        {
+          "name": "BLS",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-14",
+      "cat": "credit",
+      "weight": 3,
+      "title": "Record 6.3% private credit default rate",
+      "body": "Fitch's trailing rate hits a record for the second month. Healthcare, industrials and manufacturing reach 9.9%; software falls to 0.6%. PIK deferrals are 47% of defaults.",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-09-14/us-private-credit-default-rate-hits-a-record-of-6-3-fitch-says"
+        },
+        {
+          "name": "All Weather Finance",
+          "url": "https://allweatherfinance.com/the-default-rate-for-private-credit-in-the-united-states-rose-to-6-3-a-new-record-high-while-the-default-rate-for-the-software-industry-fell-to-0-6/"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-15",
+      "cat": "macro",
+      "weight": 2,
+      "title": "10-year Treasury at 5.02%",
+      "body": "Highest since 2007, driven by energy inflation, AI-related corporate borrowing and heavy Treasury supply.",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-09-15/us-10-year-treasury-yields-rise-to-highest-level-since-2007"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-16",
+      "cat": "macro",
+      "weight": 3,
+      "title": "Fed hikes to 3.75-4.00%",
+      "body": "First hike since July 2023, unanimous. Chair Warsh: inflation is 'too high'. The dot plot signals one more hike in 2026.",
+      "src": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html"
+        },
+        {
+          "name": "Kiplinger",
+          "url": "https://www.kiplinger.com/investing/live/fed-meeting-updates-and-commentary-september-2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-17",
+      "cat": "credit",
+      "weight": 1,
+      "title": "'1%, 6% or 19%'",
+      "body": "Bloomberg on how far default measures diverge depending on what counts as a default.",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-09-17/private-credit-defaults-are-1-6-or-19-depending-who-you-ask"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-18",
+      "cat": "redemptions",
+      "weight": 2,
+      "title": "Morgan Stanley caps NHPIF again: 11.4%",
+      "body": "Third straight capped quarter at the $7bn fund.",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-09-18/morgan-stanley-caps-private-credit-exits-again-as-11-want-out"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-22",
+      "cat": "redemptions",
+      "weight": 3,
+      "title": "Apollo caps ADS for a third quarter: 14.7%",
+      "body": "Down from 16.8% in Q2 but nearly three times the cap. Subscriptions of ~$200m against ~$700m paid out: a net outflow of ~3% of NAV.",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-09-22/apollo-caps-private-credit-fund-again-after-14-7-look-to-exit"
+        },
+        {
+          "name": "AltsWire",
+          "url": "https://altswire.com/apollo-debt-solutions-bdc-q3-redemption-requests-ease-to-14-7-still-nearly-triple-cap/"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-17",
+      "cat": "credit",
+      "weight": 2,
+      "title": "Lenders take the keys at Medallia",
+      "body": "A lender group led by Blackstone, Apollo and FS KKR takes control of the software company from Thoma Bravo in a recapitalisation. The $1.8bn 2021 buyout loan had been marked down for several quarters; at 30 June the five BDC holders carried it at 41-50 cents.",
+      "src": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/medallia-taken-over-private-credit-182600814.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-24",
+      "cat": "redemptions",
+      "weight": 1,
+      "title": "Ares caps ASIF again: 13.1%",
+      "body": "About $1.35bn requested against a 5% limit; 38.2% of each request paid. Down from 14.4% in Q2.",
+      "src": [
+        {
+          "name": "AltsWire",
+          "url": "https://altswire.com/ares-bdcs-redemption-requests-ease-but-exceed-5-cap-again/"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-28",
+      "cat": "valuation",
+      "weight": 3,
+      "title": "SEC staff statement on private-asset valuations",
+      "body": "The Chief Accountant and the Division of Investment Management tell BDCs, interval and tender-offer funds to calibrate marks against market evidence, including secondary-market prices, and to disclose PIK and non-accrual exposure in detail. Relying on manager-provided NAVs alone is not enough.",
+      "src": [
+        {
+          "name": "WilmerHale",
+          "url": "https://www.wilmerhale.com/en/insights/client-alerts/20261008-sec-staff-statement-highlights-valuation-and-disclosure-expectations-for-private-credit-and-other-illiquid-assets"
+        },
+        {
+          "name": "Kroll",
+          "url": "https://www.kroll.com/en/publications/valuation/private-credit-valuation-sec-staff-reinforces-need-for-discipline"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-30",
+      "cat": "redemptions",
+      "weight": 3,
+      "title": "Australia's Metrics freezes redemptions",
+      "body": "The A$40bn manager suspends redemptions from some unlisted funds after KPMG declines to sign off the accounts of three listed vehicles over valuation assumptions. The listed funds are suspended from trading; ASIC is monitoring. Here the auditor, not investors, forced the gate.",
+      "src": [
+        {
+          "name": "Private Equity Wire",
+          "url": "https://www.privateequitywire.co.uk/metrics-freezes-redemptions-as-australian-private-credit-pressures-mount/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-09-30/metrics-gates-some-funds-delays-release-of-financial-reports"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-30",
+      "cat": "policy",
+      "weight": 1,
+      "title": "Bank of England: private credit exposed to rising rates",
+      "body": "The Financial Policy Committee's September record warns private credit could be vulnerable as financial conditions tighten.",
+      "src": [
+        {
+          "name": "Alternative Credit Investor",
+          "url": "https://alternativecreditinvestor.com/2026/09/30/boe-warns-private-credit-vulnerable-to-rising-rates/"
+        },
+        {
+          "name": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/september-2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-02",
+      "cat": "redemptions",
+      "weight": 2,
+      "title": "Q3 backlog shrinks to $8.2bn",
+      "body": "Stanger: across 19 NAV BDCs, Q3 requests were $13.8bn, 11.5% of NAV (12.7% in Q2); about 40% were met and the unmet backlog fell from $9.8bn to $8.2bn. Demand may have peaked in Q2, but one quarter is not a trend.",
+      "src": [
+        {
+          "name": "AltsWire / Stanger",
+          "url": "https://altswire.com/nontraded-bdc-redemption-requests-decrease-in-q3-as-backlog-falls-to-8-2b/"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-02",
+      "cat": "redemptions",
+      "weight": 2,
+      "title": "Blue Owl: OCIC 16.8%, OTIC 39%",
+      "body": "$4.2bn requested across the two non-traded funds (Q2 $4.7bn, Q1 $5.4bn), mostly resubmitted tenders; both held to 5%. Goldman's $18.2bn GS Credit fund: 2%, all paid.",
+      "src": [
+        {
+          "name": "Reuters via WHTC",
+          "url": "https://whtc.com/2026/10/02/blue-owl-flagship-fund-withdrawal-requests-slow-as-private-credit-turmoil-eases/"
+        },
+        {
+          "name": "Reuters via KSL",
+          "url": "https://www.ksl.com/article/51632463/private-credit-roundup-blue-owl-redemptions-ease-tech-and-refinancing-risks-persist"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-05",
+      "cat": "markets",
+      "weight": 2,
+      "title": "New York Fed reviews banks' private credit loans",
+      "body": "Examiners have visited JPMorgan, Wells Fargo, Barclays and Morgan Stanley to review exposure, risk management, collateral quality and how banks value loans to private credit firms. Bank loans to non-banks exceed $1.5tn, 11% of all bank loans (FDIC).",
+      "src": [
+        {
+          "name": "Semafor",
+          "url": "https://www.semafor.com/article/10/05/2026/private-credit-worries-spur-fed-review"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-06",
+      "cat": "redemptions",
+      "weight": 1,
+      "title": "KKR pays above the cap",
+      "body": "K-FITS ($1bn) receives requests of 5.06% and pays them all rather than prorate. The larger K-FIT: 1.53%.",
+      "src": [
+        {
+          "name": "Yahoo Finance / Bloomberg",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/kkr-private-credit-fund-edges-184928316.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-07",
+      "cat": "valuation",
+      "weight": 2,
+      "title": "Investor suits over marks and PIK fees",
+      "body": "Suits against FS KKR, Ares and Blue Owl allege inflated loan values and incentive fees earned on PIK interest that may never be paid in cash. Example cited: Kellermeyer Bergensons, whose loans are carried at anything from about 10 to 100 cents. The managers reject the claims.",
+      "src": [
+        {
+          "name": "Semafor",
+          "url": "https://www.semafor.com/article/10/06/2026/the-worry-hanging-over-private-credit-can-anyone-trust-the-numbers"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-07",
+      "cat": "macro",
+      "weight": 3,
+      "title": "10-year Treasury above 5.35%",
+      "body": "Highest since 2002, after closing at 5.29% on 30 September. Real yields drive most of the move; markets price about 0.75 points more Fed tightening by next summer.",
+      "src": [
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/garthfriesen/2026/10/07/why-the-10-year-treasury-yield-just-hit-a-24-year-high/"
+        },
+        {
+          "name": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-08",
+      "cat": "markets",
+      "weight": 2,
+      "title": "Troubled BDCs up for sale",
+      "body": "Ares, Barings, BC Partners and Churchill have examined deals for struggling funds; BlackRock TCP, WhiteHorse, Investcorp's BDC and Apollo's MidCap Financial are reviewing options. Listed BDCs below NAV cannot raise equity, so consolidation replaces growth.",
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-10-08/private-credit-firms-see-rare-growth-shortcut-with-bdcs-for-sale"
+        },
+        {
+          "name": "AlphaMaven",
+          "url": "https://alpha-maven.com/story/private-equity/private-credit-managers-explore-bdc-sales-as-industry-consolidation-gathers-pace"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-13",
+      "cat": "redemptions",
+      "weight": 1,
+      "title": "Fitch: Q3 requests average 9.8%",
+      "body": "Across 13 of 15 perpetual non-traded BDCs, down from 10.3% in Q2. Nine funds were above 5%, largely prorated requests from earlier quarters.",
+      "src": [
+        {
+          "name": "InvestmentNews",
+          "url": "https://www.investmentnews.com/alternatives/pace-of-investors-selling-nontraded-bdcs-slows-but-remains-significant-according-to-fitch/268574"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "cat": "macro",
+      "weight": 2,
+      "title": "CPI 3.7%, gasoline +34%",
+      "body": "September headline inflation rises from 3.4% to 3.7%; core 2.6%. Equities post their biggest fall since July as hike bets rise.",
+      "src": [
+        {
+          "name": "BLS",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "cat": "credit",
+      "weight": 3,
+      "title": "Moody's: PIK hides defaults",
+      "body": "Across 607 US private credit borrowers, the 12-month default rate is 4.0%, or 5.8% counting PIK amendments and distressed extensions. 17% of borrowers use PIK; their interest cover is around break-even. Lower-rated issuers hold over half of 2027-28 maturities.",
+      "src": [
+        {
+          "name": "Private Equity Wire",
+          "url": "https://www.privateequitywire.co.uk/pik-amendments-mask-us-private-credit-stress-moodys-warns/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-10-14/us-private-credit-stress-masked-by-growing-pik-use-moody-s-says"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-15",
+      "cat": "ai",
+      "weight": 3,
+      "title": "AI rout on funding fears",
+      "body": "Chip and AI stocks fall worldwide after the CPI print; CoreWeave drops 15% in a day and credit default swaps on Oracle, SoftBank and CoreWeave widen, some to records. The debt-financed AI build-out meets 5% yields.",
+      "src": [
+        {
+          "name": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/stocks-and-dollar-slide-tech-rout-deepens"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/10/15/sk-hynix-samsung-softbank-stocks-asia-tech-rout-ai-funding-worries.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "cat": "markets",
+      "weight": 2,
+      "title": "Ares Capital buys Apollo's MidCap Financial",
+      "body": "Enterprise value about $2.6bn; $10.88 a share, roughly 85% of MidCap's 30 September NAV of about $12.86 but a 30% premium to its share price. The first large BDC takeover of the cycle: a listed fund below NAV is sold rather than left to shrink.",
+      "src": [
+        {
+          "name": "Alternative Credit Investor",
+          "url": "https://alternativecreditinvestor.com/2026/10/27/ares-capital-to-acquire-midcap-financial-from-apollo-for-2-6bn/"
+        },
+        {
+          "name": "Ares Capital 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001287750/000110465926118958/tm2628314d1_ex99-1.htm"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "cat": "credit",
+      "weight": 1,
+      "title": "Proskauer default index: 2.41%",
+      "body": "Q3 rate on 746 senior loans ($205.7bn), down from 2.51% in Q2, a second quarterly decline. Borrowers with EBITDA under $25m rose to 2.2%.",
+      "src": [
+        {
+          "name": "Proskauer",
+          "url": "https://www.proskauer.com/report/proskauers-private-credit-default-index-reveals-rate-of-241-for-q3-2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-28",
+      "cat": "macro",
+      "weight": 2,
+      "title": "Fed holds at 3.75-4.00%, two dissents for a hike",
+      "body": "Vote 10-2: Cook and Hammack wanted another 25bp. The statement calls growth 'strong' and inflation 'elevated'. Futures price a December hike at about 78%.",
+      "src": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/fed-holds-rates-steady-oct-2026/"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "cat": "credit",
+      "weight": 2,
+      "title": "Fitch: Q3 default rate a quarterly record",
+      "body": "6.3% for the year to September, up from 6.0% in Q2 and higher every quarter since Q3 2025. Industrials and consumer products 9.7% each; software 0.6%. Deferrals and PIK are half of all default events.",
+      "src": [
+        {
+          "name": "MonitorDaily / Fitch",
+          "url": "https://www.monitordaily.com/fitch-ratings-u-s-private-credit-default-rate-remains-elevated-in-q3/"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "cat": "macro",
+      "weight": 1,
+      "title": "Brent at $117.64 after Hormuz tanker attacks",
+      "body": "The expiring contract ends October up 13.6%, the highest settlement since April, after a mine strike on a tanker and attacks on Saudi sites.",
+      "src": [
+        {
+          "name": "Nation Thailand / Reuters",
+          "url": "https://www.nationthailand.com/news/40072956"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "cat": "redemptions",
+      "weight": 2,
+      "title": "BCRED pays half of what was asked",
+      "body": "Final Q3 result: 181m shares tendered, 90m bought (49.9%, $2.13bn). Net outflow $1.4bn; NAV per share $23.51, a fifth straight quarterly fall. The Q4 offer, for up to 87.5m shares, closes on 1 December.",
+      "src": [
+        {
+          "name": "CRE Daily",
+          "url": "https://www.credaily.com/briefs/bcred-pays-2-13b-for-q3-share-repurchases-fills-49-9/"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "cat": "valuation",
+      "weight": 3,
+      "title": "Q3 results: losses move into the numbers",
+      "body": "Goldman Sachs BDC non-accruals 7.3% at cost (5.0% in June), NAV down 3%. BlackRock TCP NAV down 15% to $5.61 after selling half its book to Pantheon; 14.2% of what is left is on non-accrual at cost. FS KKR improves slightly to 6.4% and adds a special dividend.",
+      "src": [
+        {
+          "name": "TCPC 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001370755/000119312526448654/tcpc-ex99_1.htm"
+        },
+        {
+          "name": "GSBD call transcript",
+          "url": "https://www.tradingkey.com/news/transcripts/262294165-"
+        },
+        {
+          "name": "FS KKR release",
+          "url": "https://www.morningstar.com/news/pr-newswire/20261105ny89658/fs-kkr-capital-corp-announces-third-quarter-2026-results"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "cat": "macro",
+      "weight": 1,
+      "title": "Oil falls 16% in a week",
+      "body": "Brent settles at $92.57 after President Trump says new attacks on Iran are 'highly unlikely' while talks continue. Tanker attacks in Hormuz continue.",
+      "src": [
+        {
+          "name": "Nation Thailand / Reuters",
+          "url": "https://www.nationthailand.com/news/world/40073309"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "cat": "macro",
+      "weight": 2,
+      "title": "October CPI +0.4%, core +0.3% again",
+      "body": "Above forecasts; core has risen 0.3% for three months running. No annual rate is published because the 2025 shutdown left no October 2025 data. Futures price an 85% chance of a 25bp hike on 9 December; Governor Waller says 50bp should be considered.",
+      "src": [
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/us-cpi-rises-october-2026/"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://cbsnews.com/news/october-cpi-report-elevated-inflation"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "cat": "policy",
+      "weight": 2,
+      "title": "Fed: private credit $1.5tn, AI now the top worry",
+      "body": "The Financial Stability Report puts US private credit at $1.5tn, up 13.8% in a year. BDC redemption requests 'trended lower' but net flows stay negative. Bank commitments to non-bank financial firms exceed $2.8tn. 87% of surveyed contacts cite AI as a risk, up from 50% in May.",
+      "src": [
+        {
+          "name": "Federal Reserve FSR",
+          "url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf"
+        },
+        {
+          "name": "Nation Thailand",
+          "url": "https://www.nationthailand.com/news/world/40073507"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "cat": "valuation",
+      "weight": 2,
+      "title": "Listed BDCs at 77 cents on the dollar",
+      "body": "Blue Owl Capital Corp closes at $10.97 against a 30 September NAV of $14.32. BC Partners agrees to buy Investcorp's BDC at 90% of adjusted NAV. Public buyers keep valuing these loan books well below the marks.",
+      "src": [
+        {
+          "name": "Lance Roberts",
+          "url": "https://lanceroberts.substack.com/p/private-credit-redemptions-why-investors"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "cat": "credit",
+      "weight": 2,
+      "title": "Fitch default rate dips to 6.2%",
+      "body": "First fall after the September record. Small borrowers (EBITDA under $25m) 10.7%; industrials and manufacturing 9.8%; retail jumps to 9.7%. Deferrals and PIK are 49% of defaults, distressed extensions 38%.",
+      "src": [
+        {
+          "name": "ABF Journal",
+          "url": "https://www.abfjournal.com/fitch-private-credit-default-rate-eases-to-6-2-in-october/"
+        },
+        {
+          "name": "Investment Executive",
+          "url": "https://www.investmentexecutive.com/news-story/research-and-markets/u-s-private-credit-defaults-ease-in-october-fitch/"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "cat": "redemptions",
+      "weight": 1,
+      "title": "Q4 tender windows open",
+      "body": "Ares' ASIF offers to buy up to 18.7m shares at the 30 November NAV (expires 18 December), alongside BCRED's offer closing 1 December. Golub's GCRED paid all Q3 requests (4.8%).",
+      "src": [
+        {
+          "name": "Crowdfunded Wealth tracker",
+          "url": "https://www.crowdfundedwealth.com/articles/private-credit-fund-redemptions-tracker-2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "cat": "markets",
+      "weight": 2,
+      "title": "New York's pension weighs a $4bn CFO",
+      "body": "The $310bn state fund is considering a collateralised fund obligation backed by stakes in about 20 private credit funds (Blackstone, Blue Owl, Sixth Street, Pimco, Ares), keeping the equity tranche. Blackstone shelved a $3bn CFO in September when buyers balked. Leverage on top of fund stakes is how liquidity is now being found.",
+      "src": [
+        {
+          "name": "ZeroHedge, citing Bloomberg",
+          "url": "https://zerohedge.com/markets/pension-goes-full-cdo-new-yorks-giant-reitrement-fund-bundles-blue-owl-blackstone-fund"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "cat": "ai",
+      "weight": 3,
+      "title": "AI credit stress hits records",
+      "body": "Five-year CDS: CoreWeave 13.1%, Oracle 3.6% (both records), SoftBank 5.0%. CoreWeave's 2031 bond falls to 76.6 cents; S&P puts its five-year default probability at 68%. The debt-funded data-centre build-out is now priced as distressed at its weakest link.",
+      "src": [
+        {
+          "name": "StockAnalysis / Reuters",
+          "url": "https://stockanalysis.com/news/ai-debt-insurance-costs-hit-records/"
+        }
+      ]
+    }
+  ]
+}

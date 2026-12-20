@@ -1,0 +1,717 @@
+{
+  "meta": {
+    "title": "The 5% Gate",
+    "subtitle": "A running monitor of stress in private credit: redemptions, gates, defaults, marks and the macro forces behind them.",
+    "as_of": "2026-11-25",
+    "as_of_label": "25 November 2026",
+    "version": "1.3",
+    "author": "Daniele Mauri",
+    "author_note": "Research and monitoring by Daniele Mauri. The stress index extends the Liquidity & Leverage Fragility Index (LLFI) built with Edoardo Birondi and Francesco Manzi (April 2026).",
+    "market_as_of": "2026-11-24"
+  },
+  "headline": {
+    "kicker": "Latest: Q3 filings and the Q4 tender window, 25 November 2026",
+    "requested": 39,
+    "cap": 5,
+    "fund": "Blue Owl Technology Income Corp",
+    "line": "Investors asked Blue Owl's tech-lending fund for 39% of their money back in Q3. The prospectus allows 5%. All seven flagship funds prorated, and Q4 windows close in December. The September filings now show non-accruals rising at 19 of the 25 BDCs we track, while listed BDCs trade as low as 77 cents per dollar of NAV."
+  },
+  "kpis": [
+    {
+      "label": "Fitch US private credit default rate",
+      "value": "6.2%",
+      "sub": "Trailing 12m to October; first dip from the 6.3% record in September",
+      "tone": "bad",
+      "src": "https://www.abfjournal.com/fitch-private-credit-default-rate-eases-to-6-2-in-october/"
+    },
+    {
+      "label": "Flagship funds prorating in Q3",
+      "value": "7 of 7",
+      "sub": "Panel average request 13.4%; Q4 tenders close in December",
+      "tone": "bad",
+      "src": "#queue"
+    },
+    {
+      "label": "Unmet redemption backlog",
+      "value": "$8.2bn",
+      "sub": "End of Q3, down from $9.8bn (Stanger, 19 NAV BDCs)",
+      "tone": "warn",
+      "src": "https://altswire.com/nontraded-bdc-redemption-requests-decrease-in-q3-as-backlog-falls-to-8-2b/"
+    },
+    {
+      "label": "BDC non-accruals (our loan tape)",
+      "value": "2.0%",
+      "sub": "Of debt at cost, 25 BDCs at 30 Sep; up at 19 of 25 since June",
+      "tone": "warn",
+      "src": "#tape"
+    },
+    {
+      "label": "10-year Treasury",
+      "value": "4.91%",
+      "sub": "24 Nov; 5.29% at end-Sept, 4.94% at end-Oct",
+      "tone": "warn",
+      "src": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611",
+      "date": "2026-11-24"
+    },
+    {
+      "label": "US high-yield spread",
+      "value": "3.63%",
+      "sub": "ICE BofA OAS, 23 Nov; 3.16% in mid-Oct",
+      "tone": "warn",
+      "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+      "date": "2026-11-23"
+    }
+  ],
+  "index": {
+    "name": "Private Credit Stress Index",
+    "short": "PCSI",
+    "bands": [
+      {
+        "to": 25,
+        "label": "Calm"
+      },
+      {
+        "to": 50,
+        "label": "Elevated"
+      },
+      {
+        "to": 75,
+        "label": "Stressed"
+      },
+      {
+        "to": 100,
+        "label": "Critical"
+      }
+    ],
+    "components": [
+      {
+        "key": "A",
+        "name": "Redemption pressure",
+        "weight": 0.35,
+        "unit": "% of NAV requested",
+        "lo": 2,
+        "hi": 20,
+        "why": "Average quarterly repurchase requests. 2% is roughly the long-run norm (1.6%); 20% is four times the 5% cap, a queue that takes over a year to clear."
+      },
+      {
+        "key": "B",
+        "name": "Gate intensity",
+        "weight": 0.15,
+        "unit": "% of flagship funds prorating",
+        "lo": 0,
+        "hi": 100,
+        "why": "Share of the flagship panel that could not pay every request in the quarter. Measures how often demand for liquidity is actually refused."
+      },
+      {
+        "key": "C",
+        "name": "Credit stress",
+        "weight": 0.3,
+        "unit": "Fitch PCDR, %",
+        "lo": 2,
+        "hi": 8,
+        "why": "Fitch's US private credit default rate, which counts distressed extensions and PIK deferrals. 2% is a benign-cycle level; 8% would exceed anything seen in the series."
+      },
+      {
+        "key": "D",
+        "name": "Rate pressure",
+        "weight": 0.2,
+        "unit": "10-year Treasury, %",
+        "lo": 3.5,
+        "hi": 5.5,
+        "why": "Long rates raise the opportunity cost of a 9-10% illiquid yield, compress sponsor equity values and tighten refinancing."
+      }
+    ],
+    "history": [
+      {
+        "q": "Q3 2025",
+        "A": 1.6,
+        "B": 0,
+        "C": 5.2,
+        "D": 4.16,
+        "flags": {
+          "A": "sector average",
+          "C": "Oct 2025 reading"
+        }
+      },
+      {
+        "q": "Q4 2025",
+        "A": 4.6,
+        "B": 0,
+        "C": 5.6,
+        "D": 4.18,
+        "flags": {
+          "A": "sector average"
+        }
+      },
+      {
+        "q": "Q1 2026",
+        "A": "panel",
+        "B": "panel",
+        "C": 5.7,
+        "D": 4.3,
+        "flags": {}
+      },
+      {
+        "q": "Q2 2026",
+        "A": "panel",
+        "B": "panel",
+        "C": 6.0,
+        "D": 4.44,
+        "flags": {}
+      },
+      {
+        "q": "Q3 2026",
+        "A": "panel",
+        "B": "panel",
+        "C": 6.3,
+        "D": 5.29,
+        "flags": {
+          "C": "Q3 (September) reading",
+          "D": "30 September"
+        }
+      },
+      {
+        "q": "Q4 2026",
+        "A": 13.36,
+        "B": 100,
+        "C": 6.2,
+        "D": 4.91,
+        "provisional": true,
+        "flags": {
+          "A": "carried from Q3 until Q4 tenders report",
+          "B": "carried from Q3 until Q4 tenders report",
+          "C": "October reading",
+          "D": "24 November"
+        }
+      }
+    ],
+    "llfi": {
+      "q": "Q1 2026",
+      "value": 64.1,
+      "note": "LLFI v1 (April 2026 report): redemption queue, NAV-lending stock, gate activation, CDX basis and bank-NDFI exposure."
+    },
+    "dial_text": "Q3 closed at 76.5, just inside critical. The Q4 reading so far is lower because the 10-year fell back below 5% and Fitch's default rate dipped to 6.2%; redemption inputs are carried from Q3 until the December tenders report. A pause, not a recovery."
+  },
+  "series": {
+    "fitch": {
+      "name": "Fitch PCDR (TTM)",
+      "points": [
+        [
+          "2025-07-31",
+          5.2
+        ],
+        [
+          "2025-10-31",
+          5.2
+        ],
+        [
+          "2025-12-31",
+          5.6
+        ],
+        [
+          "2026-01-31",
+          5.8
+        ],
+        [
+          "2026-03-31",
+          5.7
+        ],
+        [
+          "2026-06-30",
+          6.0
+        ],
+        [
+          "2026-07-31",
+          6.1
+        ],
+        [
+          "2026-08-31",
+          6.3
+        ],
+        [
+          "2026-09-30",
+          6.3
+        ],
+        [
+          "2026-10-31",
+          6.2
+        ]
+      ],
+      "src": [
+        {
+          "name": "Fitch via Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/bankruptcy-law/us-private-credit-default-rate-fell-to-5-2-in-july-fitch-says"
+        },
+        {
+          "name": "Funds Society",
+          "url": "https://www.fundssociety.com/en/news/alternatives/u-s-private-credit-default-rate-continues-to-climb/"
+        },
+        {
+          "name": "Investment Executive",
+          "url": "https://www.investmentexecutive.com/news/research-and-markets/u-s-private-credit-defaults-rise-fitch-3/"
+        },
+        {
+          "name": "ABF Journal / Fitch",
+          "url": "https://www.abfjournal.com/fitch-private-credit-default-rate-eases-to-6-2-in-october/"
+        }
+      ]
+    },
+    "proskauer": {
+      "name": "Proskauer default index",
+      "points": [
+        [
+          "2025-06-30",
+          1.76
+        ],
+        [
+          "2025-09-30",
+          1.84
+        ],
+        [
+          "2025-12-31",
+          2.46
+        ],
+        [
+          "2026-03-31",
+          2.73
+        ],
+        [
+          "2026-06-30",
+          2.51
+        ],
+        [
+          "2026-09-30",
+          2.41
+        ]
+      ],
+      "src": [
+        {
+          "name": "Proskauer",
+          "url": "https://www.proskauer.com/report/proskauers-private-credit-default-index-reveals-rate-of-241-for-q3-2026"
+        }
+      ]
+    },
+    "fed": {
+      "name": "Fed funds (upper bound)",
+      "steps": [
+        [
+          "2022-01-01",
+          0.25
+        ],
+        [
+          "2022-03-17",
+          0.5
+        ],
+        [
+          "2022-05-05",
+          1.0
+        ],
+        [
+          "2022-06-16",
+          1.75
+        ],
+        [
+          "2022-07-28",
+          2.5
+        ],
+        [
+          "2022-09-22",
+          3.25
+        ],
+        [
+          "2022-11-03",
+          4.0
+        ],
+        [
+          "2022-12-15",
+          4.5
+        ],
+        [
+          "2023-02-02",
+          4.75
+        ],
+        [
+          "2023-03-23",
+          5.0
+        ],
+        [
+          "2023-05-04",
+          5.25
+        ],
+        [
+          "2023-07-27",
+          5.5
+        ],
+        [
+          "2024-09-19",
+          5.0
+        ],
+        [
+          "2024-11-08",
+          4.75
+        ],
+        [
+          "2024-12-19",
+          4.5
+        ],
+        [
+          "2025-09-18",
+          4.25
+        ],
+        [
+          "2025-10-30",
+          4.0
+        ],
+        [
+          "2025-12-11",
+          3.75
+        ],
+        [
+          "2026-09-17",
+          4.0
+        ],
+        [
+          "2026-11-25",
+          4.0
+        ]
+      ],
+      "src": [
+        {
+          "name": "Federal Reserve",
+          "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm"
+        }
+      ]
+    },
+    "ust10": {
+      "name": "10-year Treasury",
+      "points": [
+        [
+          "2022-12-30",
+          3.88
+        ],
+        [
+          "2023-06-30",
+          3.81
+        ],
+        [
+          "2023-10-19",
+          4.98
+        ],
+        [
+          "2023-12-29",
+          3.88
+        ],
+        [
+          "2024-06-28",
+          4.36
+        ],
+        [
+          "2024-09-30",
+          3.81
+        ],
+        [
+          "2024-12-31",
+          4.58
+        ],
+        [
+          "2025-03-31",
+          4.23
+        ],
+        [
+          "2025-06-30",
+          4.24
+        ],
+        [
+          "2025-09-30",
+          4.16
+        ],
+        [
+          "2025-12-31",
+          4.18
+        ],
+        [
+          "2026-01-30",
+          4.26
+        ],
+        [
+          "2026-02-27",
+          3.97
+        ],
+        [
+          "2026-03-31",
+          4.3
+        ],
+        [
+          "2026-04-30",
+          4.4
+        ],
+        [
+          "2026-05-29",
+          4.45
+        ],
+        [
+          "2026-06-30",
+          4.44
+        ],
+        [
+          "2026-07-31",
+          4.75
+        ],
+        [
+          "2026-08-31",
+          4.75
+        ],
+        [
+          "2026-09-16",
+          5.01
+        ],
+        [
+          "2026-09-22",
+          4.96
+        ],
+        [
+          "2026-09-30",
+          5.29
+        ],
+        [
+          "2026-10-05",
+          5.31
+        ],
+        [
+          "2026-10-14",
+          5.19
+        ],
+        [
+          "2026-10-22",
+          4.96
+        ],
+        [
+          "2026-10-30",
+          4.94
+        ],
+        [
+          "2026-11-05",
+          4.84
+        ],
+        [
+          "2026-11-13",
+          5.15
+        ],
+        [
+          "2026-11-24",
+          4.91
+        ]
+      ],
+      "src": [
+        {
+          "name": "US Treasury daily par yield curve",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202610"
+        },
+        {
+          "name": "US Treasury daily par yield curve, Nov 2026",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+        }
+      ]
+    }
+  },
+  "size": [
+    {
+      "label": "US private credit (Fed)",
+      "value": 1.4,
+      "note": "~10% of US non-financial corporate debt; about 1/3 of sub-IG debt ex bank loans",
+      "src": {
+        "name": "Fed FSR, May 2026",
+        "url": "https://www.federalreserve.gov/publications/files/financial-stability-report-20260508.pdf"
+      }
+    },
+    {
+      "label": "Global, narrow (FSB)",
+      "value": 1.75,
+      "range": [
+        1.5,
+        2.0
+      ],
+      "note": "End-2024; comparable to leveraged loans or high-yield bonds",
+      "src": {
+        "name": "FSB, May 2026",
+        "url": "https://www.fsb.org/2026/05/report-on-vulnerabilities-in-private-credit/"
+      }
+    },
+    {
+      "label": "Global incl. asset-based (Morgan Stanley)",
+      "value": 3.0,
+      "note": "Start of 2025; projected ~$5tn by 2029",
+      "src": {
+        "name": "Morgan Stanley",
+        "url": "https://www.morganstanley.com/ideas/private-credit-outlook-considerations"
+      }
+    },
+    {
+      "label": "Global AUM, broad (AIMA / ACC)",
+      "value": 3.5,
+      "note": "End-2024 manager survey definition",
+      "src": {
+        "name": "Investment Executive",
+        "url": "https://www.investmentexecutive.com/news/global-private-credit-market-reaches-us3-5-trillion-aum-threshold-report/"
+      }
+    }
+  ],
+  "watchlist": [
+    {
+      "signal": "Flagship fund suspends tenders or cuts below 5%",
+      "latest": "None in the US through 25 Nov. In Australia, Metrics still has ~A$9bn frozen in two wholesale funds pending KPMG's audit",
+      "trigger": "Any fund above $10bn",
+      "status": "watch",
+      "why": "A full suspension is an information event: holders of peer funds rush to file, as with BREIT in 2022-23."
+    },
+    {
+      "signal": "New redemption requests in Q4 2026",
+      "latest": "Q4 windows open: BCRED closes 1 Dec, ASIF 18 Dec. Fed (13 Nov): BDC requests 'trended lower', net flows still negative",
+      "trigger": "Panel average rising again above 15%",
+      "status": "watch",
+      "why": "Separates a shrinking backlog from a second wave."
+    },
+    {
+      "signal": "Fitch private credit default rate",
+      "latest": "6.2% (Oct), from a 6.3% record in Sept; small borrowers 10.7%",
+      "trigger": "Above 7%",
+      "status": "alert",
+      "why": "PIK deferrals and extensions are becoming realised defaults."
+    },
+    {
+      "signal": "BDC non-accruals at cost",
+      "latest": "2.0% of debt across 25 BDCs at 30 Sep (our tape), up at 19 of 25; GSBD 7.3%, TCPC 14.2%, FSK 6.4% published",
+      "trigger": "Above 3% reported",
+      "status": "watch",
+      "why": "Converts marks into lost income and dividend cuts."
+    },
+    {
+      "signal": "Secondary price of non-traded BDC shares",
+      "latest": "Tender bids 70-85c (Aug); listed OBDC at 77c of NAV (13 Nov); MidCap sold at ~85% of NAV",
+      "trigger": "Trades clearing below 80c at size",
+      "status": "alert",
+      "why": "Becomes the reference price that auditors and regulators compare with NAV."
+    },
+    {
+      "signal": "10-year Treasury yield",
+      "latest": "4.91% (24 Nov); 4.94% at end-Oct after 5.29% at end-Sept",
+      "trigger": "Above 5.25%",
+      "status": "watch",
+      "why": "Opportunity cost for wealth investors; sponsor equity cushions shrink."
+    },
+    {
+      "signal": "Fed policy path",
+      "latest": "Held 3.75-4.00% on 28 Oct, two dissents for a hike; futures ~85% for +25bp on 9 Dec",
+      "trigger": "Upper bound above 4.25%",
+      "status": "watch",
+      "why": "Every 100bp on SOFR takes ~0.2x off a typical borrower's interest cover."
+    },
+    {
+      "signal": "Public high-yield spread",
+      "latest": "3.63% OAS (23 Nov), up from 3.16% in mid-Oct; yield 8.36%",
+      "trigger": "Above 4.5%",
+      "status": "watch",
+      "why": "The test of contagion: so far public credit is not pricing a private credit crisis."
+    },
+    {
+      "signal": "AI borrowers' credit",
+      "latest": "Records on 24 Nov: CDS CoreWeave 13.1%, Oracle 3.6%; CoreWeave 2031 bond at 77c, S&P default probability 68%",
+      "trigger": "A large AI or data-centre borrower restructures",
+      "status": "alert",
+      "why": "Private credit is a main funder of data centres; a repricing there hits marks and the AI-infrastructure pipeline."
+    },
+    {
+      "signal": "Bank financing to private credit",
+      "latest": "Fed FSR (13 Nov): bank commitments to non-bank financials above $2.8tn; NY Fed review of large banks continues",
+      "trigger": "Several large banks cut advance rates",
+      "status": "watch",
+      "why": "Back-leverage and NAV loans turn falling marks into forced sales."
+    },
+    {
+      "signal": "Insurers' private-letter ratings",
+      "latest": "NAIC challenge process live; NY pension weighs a $4bn CFO sold mostly to insurers (24 Nov)",
+      "trigger": "First material NAIC downgrades",
+      "status": "watch",
+      "why": "Life insurers hold ~$1tn of private credit; capital charges rise if ratings are challenged."
+    },
+    {
+      "signal": "Valuation enforcement",
+      "latest": "Q3 filings are the first under the SEC's 28 Sep statement; suits vs FS KKR, Ares, Blue Owl continue; SDNY inquiry",
+      "trigger": "Charges or a forced restatement",
+      "status": "watch",
+      "why": "Would force marks toward secondary prices across the industry at once."
+    },
+    {
+      "signal": "Oil and inflation",
+      "latest": "Brent ~$92 (11 Nov) after $118 on 30 Oct; October CPI +0.4% m/m, core +0.3%",
+      "trigger": "Brent back above $110",
+      "status": "watch",
+      "why": "Margin squeeze for consumer and industrial borrowers, where defaults now concentrate (9.9%)."
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Slow grind",
+      "prob": 52,
+      "tone": "warn",
+      "summary": "Caps hold at 5%, queues shrink slowly, losses concentrate in weak vintages.",
+      "detail": [
+        "Panel requests drift from ~13% to 8-10% by mid-2027 as backlogs clear and new requests keep falling (the Fed says BDC requests 'trended lower' in Q3).",
+        "Fitch default rate stays in a 6-7% range; losses concentrated in consumer, healthcare and industrial borrowers.",
+        "Higher SOFR supports lender income, so most dividends hold; NAVs drift down 2-4% a year.",
+        "More funds use loan sales, mergers or listings (the OBDC II route) to return capital. Fundraising shifts to institutions and asset-based finance."
+      ]
+    },
+    {
+      "name": "Double squeeze",
+      "prob": 30,
+      "tone": "bad",
+      "summary": "Rates and recession hit at once. A flagship fund goes further than a cap.",
+      "detail": [
+        "Fed hikes to 4.25-4.50%, the 10-year returns above 5.25% and oil above $110; growth slows. Early October looked like this (5.31% on 5 Oct, Brent $118 on 30 Oct) before both eased.",
+        "The share of borrowers with interest cover below 1x (roughly 10-25% today, depending on the sample) keeps rising; defaults move to 8-10%.",
+        "One large evergreen fund cuts its tender below 5% or suspends it. Peer requests jump, as after BREIT.",
+        "Marks move toward secondary prices: NAV cuts of 5-10%. Banks cut advance rates on back-leverage."
+      ]
+    },
+    {
+      "name": "Systemic tail",
+      "prob": 10,
+      "tone": "bad",
+      "summary": "Forced selling spreads to banks and insurers.",
+      "detail": [
+        "NAV-loan and back-leverage margin calls force sales of the most liquid loans, which then become comparables for everyone else.",
+        "Secondary prices near 70c become marks; bank capital ratios lose tens of basis points; insurers face NAIC rating challenges.",
+        "Runs spread to semi-liquid real estate and infrastructure funds; public high-yield spreads gap out above 5%."
+      ]
+    },
+    {
+      "name": "Re-rating",
+      "prob": 8,
+      "tone": "ok",
+      "summary": "Oil falls, the Fed pauses, queues clear.",
+      "detail": [
+        "A durable ceasefire brings oil and inflation down; the 10-year falls back below 4.5%.",
+        "Loan sales near par validate marks; backlogs clear by mid-2027 and inflows resume."
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-25",
+      "text": "Loan tape refreshed to 30 September 2026 (25 BDCs; Oaktree Strategic Credit not yet filed): non-accruals up at 19 of 25 funds, 2.0% of debt at cost; new workbook BDC_Loan_Tape_2026Q3.xlsx. Fitch September (6.3%, quarterly record) and October (6.2%), Proskauer Q3 (2.41%), Fed hold, October CPI, Fed Financial Stability Report. Indicative Q4 index row added. 15 new timeline entries; scenario odds shifted slightly back toward the slow grind."
+    },
+    {
+      "date": "2026-10-15",
+      "text": "Q3 tender results complete (all seven panel funds prorated; backlog down to $8.2bn). Stress index Q3 final at the critical threshold, driven by the 10-year at 5.29%. 16 new timeline entries (SEC valuation statement, Metrics freeze, NY Fed bank review, suits over PIK fees, Moody's on PIK, AI rout). Scenario odds shifted toward the adverse cases. Loan tape unchanged: Q3 10-Q filings are due in November."
+    },
+    {
+      "date": "2026-09-23",
+      "text": "Added the loan tape: 20,040 investment lines from the 30 June 2026 10-Q filings of 26 BDCs (SEC EDGAR XBRL), matched across lenders. New section 'Inside the loan books' and Excel workbook BDC_Loan_Tape_2026Q2.xlsx."
+    },
+    {
+      "date": "2026-09-23",
+      "text": "First edition. History from 2022, fund-level tracker Q4 2025 to Q3 2026, stress index v2, scenarios and watchlist."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "_note": "Published non-accrual figures used to check the loan tape. Update each quarter from the funds' earnings releases (admin panel or by hand). metric = na_cost or na_fv. Rows are shown only when period equals the loan tape period.",
+  "period": "2026-09-30",
+  "rows": [
+    {
+      "fund": "FSK",
+      "measure": "Non-accruals at amortized cost",
+      "published": "6.4%",
+      "metric": "na_cost",
+      "source": "https://www.morningstar.com/news/pr-newswire/20261105ny89658/fs-kkr-capital-corp-announces-third-quarter-2026-results"
+    },
+    {
+      "fund": "FSK",
+      "measure": "Non-accruals at fair value",
+      "published": "3.4%",
+      "metric": "na_fv",
+      "source": "https://www.morningstar.com/news/pr-newswire/20261105ny89658/fs-kkr-capital-corp-announces-third-quarter-2026-results"
+    },
+    {
+      "fund": "TCPC",
+      "measure": "Non-accruals at cost",
+      "published": "14.2%",
+      "metric": "na_cost",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001370755/000119312526448654/tcpc-ex99_1.htm"
+    },
+    {
+      "fund": "TCPC",
+      "measure": "Non-accruals at fair value",
+      "published": "3.4%",
+      "metric": "na_fv",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001370755/000119312526448654/tcpc-ex99_1.htm"
+    },
+    {
+      "fund": "GSBD",
+      "measure": "Non-accruals at amortized cost",
+      "published": "7.3%",
+      "metric": "na_cost",
+      "source": "https://www.tradingkey.com/news/transcripts/262294165-"
+    },
+    {
+      "fund": "GSBD",
+      "measure": "Non-accruals at fair value",
+      "published": "4.2%",
+      "metric": "na_fv",
+      "source": "https://www.tradingkey.com/news/transcripts/262294165-"
+    },
+    {
+      "fund": "ARCC",
+      "measure": "Non-accruals at cost (incl. equity)",
+      "published": "2.4%",
+      "metric": "na_cost",
+      "source": "https://lanceroberts.substack.com/p/private-credit-redemptions-why-investors"
+    }
+  ]
+}

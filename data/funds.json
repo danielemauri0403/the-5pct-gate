@@ -1,0 +1,466 @@
+{
+  "_note": "Quarterly repurchase requests as % of shares/NAV. status: 'paid' = all requests met, 'capped' = prorated at the cap, 'raised' = cap lifted and requests met, 'halted' = quarterly tenders ended, null value = not yet reported. 'panel' = included in the stress-index redemption panel.",
+  "quarters": [
+    "Q4 2025",
+    "Q1 2026",
+    "Q2 2026",
+    "Q3 2026",
+    "Q4 2026"
+  ],
+  "funds": [
+    {
+      "id": "ADS",
+      "name": "Apollo Debt Solutions BDC",
+      "manager": "Apollo",
+      "size": "$14.2bn NAV (Aug 2026)",
+      "panel": true,
+      "q": {
+        "Q1 2026": {
+          "req": 11.2,
+          "status": "capped",
+          "note": "5% cap; ~45% of each request paid ($722.6m)"
+        },
+        "Q2 2026": {
+          "req": 16.8,
+          "status": "capped",
+          "note": "$2.4bn requested; 29.8% of each request paid"
+        },
+        "Q3 2026": {
+          "req": 14.7,
+          "status": "capped",
+          "note": "Third straight capped quarter; ~$700m paid, net outflow ~3% of NAV"
+        }
+      },
+      "src": [
+        {
+          "name": "AltsWire",
+          "url": "https://altswire.com/apollo-debt-solutions-bdc-q3-redemption-requests-ease-to-14-7-still-nearly-triple-cap/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-09-22/apollo-caps-private-credit-fund-again-after-14-7-look-to-exit"
+        }
+      ]
+    },
+    {
+      "id": "BCRED",
+      "name": "Blackstone Private Credit Fund",
+      "manager": "Blackstone",
+      "size": "$41.1bn NAV (Sep 2026)",
+      "panel": true,
+      "q": {
+        "Q1 2026": {
+          "req": 7.9,
+          "status": "raised",
+          "note": "Cap lifted to ~7.9%; Blackstone and staff added ~$400m; all requests met"
+        },
+        "Q2 2026": {
+          "req": 10.0,
+          "status": "capped",
+          "note": "$4.5bn requested; first time BCRED held to the 5% cap"
+        },
+        "Q3 2026": {
+          "req": 10.0,
+          "status": "capped",
+          "note": "$4.3bn requested (incl. ~$2.3bn Q2 carry-over); 49.9% of tendered shares bought ($2.13bn). Q4 offer closes 1 Dec"
+        }
+      },
+      "src": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/06/04/blackstone-caps-withdrawals-private-credit.html"
+        },
+        {
+          "name": "AltsWire",
+          "url": "https://altswire.com/bcred-caps-q3-repurchases-at-5-as-requests-hit-4-3b-about-10-of-shares/"
+        },
+        {
+          "name": "CRE Daily",
+          "url": "https://www.credaily.com/briefs/bcred-pays-2-13b-for-q3-share-repurchases-fills-49-9/"
+        }
+      ]
+    },
+    {
+      "id": "HLEND",
+      "name": "HPS Corporate Lending Fund",
+      "manager": "BlackRock / HPS",
+      "size": "~$26bn",
+      "panel": true,
+      "q": {
+        "Q1 2026": {
+          "req": 9.3,
+          "status": "capped",
+          "note": "$1.2bn requested; $620m paid"
+        },
+        "Q2 2026": {
+          "req": 13.3,
+          "status": "capped",
+          "note": "Requests rose to 13.3%"
+        },
+        "Q3 2026": {
+          "req": 11.5,
+          "status": "capped",
+          "note": "~43% of tendered shares accepted (~$600m)"
+        }
+      },
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-03-06/blackrock-s-26-billion-private-credit-fund-limits-withdrawals"
+        },
+        {
+          "name": "AltsWire",
+          "url": "https://altswire.com/blackrocks-bdebt-clears-5-tender-cap-while-hlend-prorates-again/"
+        }
+      ]
+    },
+    {
+      "id": "OCIC",
+      "name": "Blue Owl Credit Income Corp",
+      "manager": "Blue Owl",
+      "size": "$35.5bn portfolio",
+      "panel": true,
+      "q": {
+        "Q4 2025": {
+          "req": 5.2,
+          "status": "paid",
+          "note": "$1.01bn repurchased; all requests met"
+        },
+        "Q1 2026": {
+          "req": 21.9,
+          "status": "capped",
+          "note": "~$4.2bn requested; capped at 5%"
+        },
+        "Q2 2026": {
+          "req": 18.8,
+          "status": "capped",
+          "note": "~$3.6bn requested; ~27% of each request paid"
+        },
+        "Q3 2026": {
+          "req": 16.8,
+          "status": "capped",
+          "note": "Down from 18.8%; Blue Owl says most requests were resubmitted tenders. Repurchases held to 5%."
+        }
+      },
+      "src": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/04/02/blue-owl-private-credit-funds-redemptions-requests.html"
+        },
+        {
+          "name": "AltsWire",
+          "url": "https://altswire.com/blue-owl-bdcs-draw-4-7b-in-combined-redemption-requests-as-demand-eases/"
+        },
+        {
+          "name": "Reuters via WHTC",
+          "url": "https://whtc.com/2026/10/02/blue-owl-flagship-fund-withdrawal-requests-slow-as-private-credit-turmoil-eases/"
+        }
+      ]
+    },
+    {
+      "id": "OTIC",
+      "name": "Blue Owl Technology Income Corp",
+      "manager": "Blue Owl",
+      "size": "$5.2bn portfolio",
+      "panel": false,
+      "q": {
+        "Q4 2025": {
+          "req": 15.4,
+          "status": "raised",
+          "note": "Offer enlarged to ~19%; all requests met ($527m)"
+        },
+        "Q1 2026": {
+          "req": 40.7,
+          "status": "capped",
+          "note": "Tech-lending fund; capped at 5%"
+        },
+        "Q2 2026": {
+          "req": 38.1,
+          "status": "capped",
+          "note": "~$1.1bn requested; ~13% of each request paid"
+        },
+        "Q3 2026": {
+          "req": 39.0,
+          "status": "capped",
+          "note": "~$1.1bn requested (38.1% in Q2); capped at 5%"
+        }
+      },
+      "src": [
+        {
+          "name": "PitchBook",
+          "url": "https://pitchbook.com/news/articles/private-credit-bdc-redemption-requests-likely-to-peak-in-q2-2026-bofa"
+        },
+        {
+          "name": "AltsWire",
+          "url": "https://altswire.com/blue-owl-bdcs-draw-4-7b-in-combined-redemption-requests-as-demand-eases/"
+        },
+        {
+          "name": "Private Equity Wire",
+          "url": "https://www.privateequitywire.co.uk/blue-owl-redemption-requests-ease/"
+        }
+      ]
+    },
+    {
+      "id": "ASIF",
+      "name": "Ares Strategic Income Fund",
+      "manager": "Ares",
+      "size": "$10.8bn NAV",
+      "panel": true,
+      "q": {
+        "Q1 2026": {
+          "req": 11.6,
+          "status": "capped",
+          "note": "43.1% of each request paid ($523.5m)"
+        },
+        "Q2 2026": {
+          "req": 14.4,
+          "status": "capped",
+          "note": "~$1.54bn requested; 34.7% paid"
+        },
+        "Q3 2026": {
+          "req": 13.1,
+          "status": "capped",
+          "note": "~$1.35bn requested; 38.2% of each request paid (~$515m). Q4 offer open to 18 Dec"
+        }
+      },
+      "src": [
+        {
+          "name": "With Intelligence",
+          "url": "https://www.withintelligence.com/insights/apollo-and-ares-cap-redemptions-for-non-traded-bdcs/"
+        },
+        {
+          "name": "AltsWire",
+          "url": "https://altswire.com/ares-strategic-income-fund-caps-q2-tender-at-5-as-redemption-demand-reaches-14-4/"
+        },
+        {
+          "name": "AltsWire",
+          "url": "https://altswire.com/ares-bdcs-redemption-requests-ease-but-exceed-5-cap-again/"
+        },
+        {
+          "name": "Crowdfunded Wealth",
+          "url": "https://www.crowdfundedwealth.com/articles/private-credit-fund-redemptions-tracker-2026"
+        }
+      ]
+    },
+    {
+      "id": "CCLFX",
+      "name": "Cliffwater Corporate Lending Fund",
+      "manager": "Cliffwater",
+      "size": "~$31bn",
+      "panel": true,
+      "q": {
+        "Q1 2026": {
+          "req": 7.0,
+          "status": "raised",
+          "note": "Requests just over 7%; cap set at 7% (reports differ on the exact figure)"
+        },
+        "Q2 2026": {
+          "req": 17.0,
+          "status": "capped",
+          "note": "Interval fund; capped at 5%"
+        },
+        "Q3 2026": {
+          "req": 16.0,
+          "status": "capped",
+          "note": "Third quarter above the cap; requesters have recovered 78% of capital since Q1"
+        }
+      },
+      "src": [
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/03/14/private-credit-meltdown-how-wall-streets-blackstone-kkr-apollo-ares-blue-owl-investment-craze-panic/"
+        },
+        {
+          "name": "PitchBook",
+          "url": "https://pitchbook.com/news/articles/cliffwater-private-credit-fund-redemption-requests-total-16-of-shares-in-q3"
+        }
+      ]
+    },
+    {
+      "id": "NHPIF",
+      "name": "North Haven Private Income Fund",
+      "manager": "Morgan Stanley",
+      "size": "~$7bn",
+      "panel": true,
+      "q": {
+        "Q1 2026": {
+          "req": 10.9,
+          "status": "capped",
+          "note": "Held to the 5% prospectus limit"
+        },
+        "Q2 2026": {
+          "req": 11.6,
+          "status": "capped",
+          "note": "Capped at 5%"
+        },
+        "Q3 2026": {
+          "req": 11.4,
+          "status": "capped",
+          "note": "Third straight capped quarter"
+        }
+      },
+      "src": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-06-23/morgan-stanley-caps-private-credit-fund-after-11-6-exit-request"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-09-18/morgan-stanley-caps-private-credit-exits-again-as-11-want-out"
+        }
+      ]
+    },
+    {
+      "id": "KFITS",
+      "name": "KKR FS Income Trust Select",
+      "manager": "KKR / FS",
+      "size": "~$1.0bn NAV",
+      "panel": false,
+      "q": {
+        "Q3 2026": {
+          "req": 5.06,
+          "status": "raised",
+          "note": "Requests just above the 5% limit; KKR paid all of them. Sister fund K-FIT: 1.53%, paid in full."
+        }
+      },
+      "src": [
+        {
+          "name": "Yahoo Finance / Bloomberg",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/kkr-private-credit-fund-edges-184928316.html"
+        }
+      ]
+    },
+    {
+      "id": "GCRED",
+      "name": "Golub Capital Private Credit Fund",
+      "manager": "Golub",
+      "size": "~$9bn debt portfolio",
+      "panel": false,
+      "q": {
+        "Q3 2026": {
+          "req": 4.8,
+          "status": "paid",
+          "note": "Offer closed 28 Oct; all 8.9m tendered shares bought ($217m)"
+        }
+      },
+      "src": [
+        {
+          "name": "Crowdfunded Wealth tracker",
+          "url": "https://www.crowdfundedwealth.com/articles/private-credit-fund-redemptions-tracker-2026"
+        }
+      ]
+    },
+    {
+      "id": "GS Credit",
+      "name": "Goldman Sachs Private Credit Corp",
+      "manager": "Goldman Sachs",
+      "size": "$18.2bn",
+      "panel": false,
+      "q": {
+        "Q2 2026": {
+          "req": 3.2,
+          "status": "paid",
+          "note": "Below the 5% limit"
+        },
+        "Q3 2026": {
+          "req": 2.0,
+          "status": "paid",
+          "note": "Below the 5% limit; ~$400m gross inflows in the quarter"
+        }
+      },
+      "src": [
+        {
+          "name": "Reuters via KSL",
+          "url": "https://www.ksl.com/article/51632463/private-credit-roundup-blue-owl-redemptions-ease-tech-and-refinancing-risks-persist"
+        }
+      ]
+    },
+    {
+      "id": "BDEBT",
+      "name": "BlackRock Private Credit Fund",
+      "manager": "BlackRock",
+      "size": "n/d",
+      "panel": false,
+      "q": {
+        "Q3 2026": {
+          "req": 4.6,
+          "status": "paid",
+          "note": "4.58% tendered; all shares bought without proration"
+        }
+      },
+      "src": [
+        {
+          "name": "AltsWire",
+          "url": "https://altswire.com/blackrocks-bdebt-clears-5-tender-cap-while-hlend-prorates-again/"
+        }
+      ]
+    },
+    {
+      "id": "OBDC II",
+      "name": "Blue Owl Capital Corp II",
+      "manager": "Blue Owl",
+      "size": "$1.6bn portfolio",
+      "panel": false,
+      "q": {
+        "Q1 2026": {
+          "req": null,
+          "status": "halted",
+          "note": "Quarterly tenders ended; ~30% of NAV returned via loan sales at 99.7% of par"
+        }
+      },
+      "src": [
+        {
+          "name": "AltsWire",
+          "url": "https://altswire.com/blue-owl-sells-1-4b-in-loans-halts-obdc-ii-redemptions-and-shifts-to-capital-returns/"
+        }
+      ]
+    }
+  ],
+  "sector": [
+    {
+      "q": "Q3 2025",
+      "avg": 1.6,
+      "label": "Non-traded BDC average",
+      "src": {
+        "name": "U.S. Bank",
+        "url": "https://www.usbank.com/investing/financial-perspectives/market-news/private-credit.html"
+      }
+    },
+    {
+      "q": "Q4 2025",
+      "avg": 4.6,
+      "label": "Private BDC average",
+      "src": {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/private-placement-bdcs-meet-74-185629852.html"
+      }
+    },
+    {
+      "q": "Q1 2026",
+      "avg": 12.1,
+      "label": "Non-traded BDC average (median 10.1%)",
+      "src": {
+        "name": "With Intelligence",
+        "url": "https://www.withintelligence.com/insights/what-is-actually-going-on-in-bdc-portfolios/"
+      }
+    },
+    {
+      "q": "Q2 2026",
+      "avg": 10.3,
+      "label": "Average of 16 non-traded BDCs (Fitch)",
+      "src": {
+        "name": "Finimize / Fitch",
+        "url": "https://finimize.com/content/private-credit-investors-are-paying-up-to-exit"
+      }
+    },
+    {
+      "q": "Q3 2026",
+      "avg": 9.8,
+      "label": "Average of 13 of 15 non-traded BDCs (Fitch)",
+      "src": {
+        "name": "InvestmentNews / Fitch",
+        "url": "https://www.investmentnews.com/alternatives/pace-of-investors-selling-nontraded-bdcs-slows-but-remains-significant-according-to-fitch/268574"
+      }
+    }
+  ]
+}

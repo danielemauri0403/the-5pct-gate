@@ -1,0 +1,2837 @@
+{
+"summary": {
+"funds": 25,
+"rows": 19799,
+"positions": 12448,
+"debt_par_bn": 290.6,
+"borrowers": 3366,
+"shared": 789,
+"strict_shared": 354,
+"median_gap": 0.6,
+"gap5": 64,
+"gap10": 30,
+"gap20": 12,
+"gap_med_distressed": 7.8,
+"n_distressed_shared": 84,
+"gap_med_healthy": 0.5,
+"n_healthy_shared": 705,
+"na_disagree": 11,
+"stressed": 221,
+"stressed_par_bn": 12.2,
+"h2h_n": 578,
+"h2h_median": -0.02,
+"h2h_mean": -0.28,
+"h2h_nt_higher2": 15,
+"h2h_nt_lower2": 31,
+"pik_share": 12.6,
+"pik_at_par_share": 6.7,
+"below80_share": 4.6,
+"below90_share": 8.5,
+"unknown_lien_funds": [
+"BCRED",
+"BXSL",
+"FSK",
+"HLEND",
+"KFIT"
+],
+"period": "2026-09-30",
+"hist": [
+{
+"bin": "<50",
+"pct": 1.11
+},
+{
+"bin": "50-70",
+"pct": 1.35
+},
+{
+"bin": "70-80",
+"pct": 2.18
+},
+{
+"bin": "80-90",
+"pct": 3.89
+},
+{
+"bin": "90-95",
+"pct": 5.77
+},
+{
+"bin": "95-98",
+"pct": 13.08
+},
+{
+"bin": "98-100",
+"pct": 68.47
+},
+{
+"bin": ">100",
+"pct": 4.15
+}
+]
+},
+"funds": [
+{
+"id": "ARCC",
+"name": "Ares Capital",
+"manager": "Ares",
+"type": "listed",
+"debt_fv_bn": 23.25,
+"positions": 956,
+"wavg_mark": 96.1,
+"below90": 9.8,
+"below80": 5.1,
+"pik": 16.1,
+"pik_at_par": 7.5,
+"na_cost": 3.11,
+"na_fv": 1.83,
+"vs_peers": 0.05,
+"shared_n": 66,
+"stressed_pct": 4.3,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/arcc-20260930.htm"
+},
+{
+"id": "OBDC",
+"name": "Blue Owl Capital Corp",
+"manager": "Blue Owl",
+"type": "listed",
+"debt_fv_bn": 12.81,
+"positions": 252,
+"wavg_mark": 94.3,
+"below90": 11.0,
+"below80": 7.3,
+"pik": 14.8,
+"pik_at_par": 7.7,
+"na_cost": 3.39,
+"na_fv": 1.02,
+"vs_peers": 0.08,
+"shared_n": 61,
+"stressed_pct": 5.7,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1655888/000165588826000069/obdc-20260930.htm"
+},
+{
+"id": "BXSL",
+"name": "Blackstone Secured Lending",
+"manager": "Blackstone",
+"type": "listed",
+"debt_fv_bn": 12.67,
+"positions": 494,
+"wavg_mark": 96.6,
+"below90": 8.2,
+"below80": 4.4,
+"pik": 14.2,
+"pik_at_par": 5.2,
+"na_cost": 2.7,
+"na_fv": 1.97,
+"vs_peers": -0.22,
+"shared_n": 74,
+"stressed_pct": 4.9,
+"lien_disclosed": false,
+"url": "https://www.sec.gov/Archives/edgar/data/1736035/000173603526000020/bxsl-20260930.htm"
+},
+{
+"id": "FSK",
+"name": "FS KKR Capital",
+"manager": "KKR / FS",
+"type": "listed",
+"debt_fv_bn": 8.77,
+"positions": 438,
+"wavg_mark": 93.0,
+"below90": 20.0,
+"below80": 10.2,
+"pik": 4.1,
+"pik_at_par": 3.8,
+"na_cost": 7.11,
+"na_fv": 3.49,
+"vs_peers": 0.41,
+"shared_n": 20,
+"stressed_pct": 13.5,
+"lien_disclosed": false,
+"url": "https://www.sec.gov/Archives/edgar/data/1422183/000162828026070499/fsk-20260930.htm"
+},
+{
+"id": "GBDC",
+"name": "Golub Capital BDC",
+"manager": "Golub",
+"type": "listed",
+"debt_fv_bn": 7.25,
+"positions": 1055,
+"wavg_mark": 96.9,
+"below90": 5.7,
+"below80": 2.2,
+"pik": 23.2,
+"pik_at_par": 11.0,
+"na_cost": 1.96,
+"na_fv": 1.03,
+"vs_peers": -0.05,
+"shared_n": 77,
+"stressed_pct": 4.2,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1476765/000147676526000085/gbdc-20260930.htm"
+},
+{
+"id": "TCPC",
+"name": "BlackRock TCP Capital",
+"manager": "BlackRock",
+"type": "listed",
+"debt_fv_bn": 0.51,
+"positions": 150,
+"wavg_mark": 79.2,
+"below90": 43.9,
+"below80": 34.5,
+"pik": 29.0,
+"pik_at_par": 4.1,
+"na_cost": 17.4,
+"na_fv": 3.52,
+"vs_peers": -2.1,
+"shared_n": 9,
+"stressed_pct": 35.8,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1370755/000119312526448640/tcpc-20260930.htm"
+},
+{
+"id": "GSBD",
+"name": "Goldman Sachs BDC",
+"manager": "Goldman Sachs",
+"type": "listed",
+"debt_fv_bn": 2.83,
+"positions": 313,
+"wavg_mark": 91.8,
+"below90": 18.3,
+"below80": 10.5,
+"pik": 21.4,
+"pik_at_par": 4.2,
+"na_cost": 7.98,
+"na_fv": 4.8,
+"vs_peers": -0.45,
+"shared_n": 44,
+"stressed_pct": 11.0,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1572694/000119312526450076/gsbd-20260930.htm"
+},
+{
+"id": "MSDL",
+"name": "Morgan Stanley Direct Lending",
+"manager": "Morgan Stanley",
+"type": "listed",
+"debt_fv_bn": 3.68,
+"positions": 524,
+"wavg_mark": 95.5,
+"below90": 8.5,
+"below80": 5.8,
+"pik": 13.4,
+"pik_at_par": 4.3,
+"na_cost": 3.71,
+"na_fv": 1.86,
+"vs_peers": 0.21,
+"shared_n": 86,
+"stressed_pct": 5.8,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1782524/000119312526449886/msdl-20260930.htm"
+},
+{
+"id": "OCSL",
+"name": "Oaktree Specialty Lending",
+"manager": "Oaktree",
+"type": "listed",
+"debt_fv_bn": 3.07,
+"positions": 526,
+"wavg_mark": 94.2,
+"below90": 10.3,
+"below80": 5.7,
+"pik": 9.7,
+"pik_at_par": 6.9,
+"na_cost": 3.32,
+"na_fv": 1.55,
+"vs_peers": -0.4,
+"shared_n": 83,
+"stressed_pct": 9.4,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1414932/000141493226000023/ocsl-20260930.htm"
+},
+{
+"id": "TSLX",
+"name": "Sixth Street Specialty Lending",
+"manager": "Sixth Street",
+"type": "listed",
+"debt_fv_bn": 3.36,
+"positions": 97,
+"wavg_mark": 97.3,
+"below90": 7.5,
+"below80": 2.4,
+"pik": 9.7,
+"pik_at_par": 5.8,
+"na_cost": 2.03,
+"na_fv": 1.13,
+"vs_peers": 0.11,
+"shared_n": 12,
+"stressed_pct": 1.2,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1508655/000119312526445299/tslx-20260930.htm"
+},
+{
+"id": "NMFC",
+"name": "New Mountain Finance",
+"manager": "New Mountain",
+"type": "listed",
+"debt_fv_bn": 3.58,
+"positions": 433,
+"wavg_mark": 93.8,
+"below90": 18.8,
+"below80": 10.0,
+"pik": 11.3,
+"pik_at_par": 5.4,
+"na_cost": 1.38,
+"na_fv": 0.58,
+"vs_peers": 0.37,
+"shared_n": 73,
+"stressed_pct": 10.1,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1496099/000149609926000034/nmfc-20260930.htm"
+},
+{
+"id": "CGBD",
+"name": "Carlyle Secured Lending",
+"manager": "Carlyle",
+"type": "listed",
+"debt_fv_bn": 3.41,
+"positions": 242,
+"wavg_mark": 96.6,
+"below90": 6.8,
+"below80": 3.5,
+"pik": 11.4,
+"pik_at_par": 7.1,
+"na_cost": 1.51,
+"na_fv": 0.73,
+"vs_peers": 0.16,
+"shared_n": 64,
+"stressed_pct": 5.0,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1544206/000154420626000068/csl-20260930.htm"
+},
+{
+"id": "BBDC",
+"name": "Barings BDC",
+"manager": "Barings",
+"type": "listed",
+"debt_fv_bn": 2.07,
+"positions": 434,
+"wavg_mark": 95.7,
+"below90": 8.8,
+"below80": 6.8,
+"pik": 16.8,
+"pik_at_par": 6.3,
+"na_cost": 3.3,
+"na_fv": 1.8,
+"vs_peers": 0.63,
+"shared_n": 8,
+"stressed_pct": 7.9,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1379785/000137978526000040/bbdc-20260930.htm"
+},
+{
+"id": "MFIC",
+"name": "MidCap Financial",
+"manager": "Apollo",
+"type": "listed",
+"debt_fv_bn": 2.59,
+"positions": 346,
+"wavg_mark": 94.4,
+"below90": 15.3,
+"below80": 9.2,
+"pik": 5.4,
+"pik_at_par": 0.4,
+"na_cost": 8.78,
+"na_fv": 5.59,
+"vs_peers": 0.1,
+"shared_n": 17,
+"stressed_pct": 12.4,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1278752/000119312526447829/mfic-20260930.htm"
+},
+{
+"id": "OTF",
+"name": "Blue Owl Technology Finance",
+"manager": "Blue Owl",
+"type": "listed",
+"debt_fv_bn": 12.71,
+"positions": 193,
+"wavg_mark": 96.9,
+"below90": 7.5,
+"below80": 3.4,
+"pik": 15.0,
+"pik_at_par": 10.0,
+"na_cost": 0.5,
+"na_fv": 0.2,
+"vs_peers": 0.06,
+"shared_n": 65,
+"stressed_pct": 2.0,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1747777/000174777726000036/ortf-20260930.htm"
+},
+{
+"id": "BCRED",
+"name": "Blackstone Private Credit Fund",
+"manager": "Blackstone",
+"type": "non-traded",
+"debt_fv_bn": 76.75,
+"positions": 1500,
+"wavg_mark": 95.8,
+"below90": 10.4,
+"below80": 5.8,
+"pik": 13.9,
+"pik_at_par": 6.0,
+"na_cost": 2.58,
+"na_fv": 1.63,
+"vs_peers": -0.1,
+"shared_n": 185,
+"stressed_pct": 6.0,
+"lien_disclosed": false,
+"url": "https://www.sec.gov/Archives/edgar/data/1803498/000180349826000063/bcred-20260930.htm"
+},
+{
+"id": "ADS",
+"name": "Apollo Debt Solutions BDC",
+"manager": "Apollo",
+"type": "non-traded",
+"debt_fv_bn": 25.43,
+"positions": 503,
+"wavg_mark": 97.9,
+"below90": 4.3,
+"below80": 2.5,
+"pik": 7.0,
+"pik_at_par": 5.1,
+"na_cost": 1.03,
+"na_fv": 0.5,
+"vs_peers": -0.48,
+"shared_n": 94,
+"stressed_pct": 2.5,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1837532/000119312526449955/ck0001837532-20260930.htm"
+},
+{
+"id": "HLEND",
+"name": "HPS Corporate Lending Fund",
+"manager": "BlackRock / HPS",
+"type": "non-traded",
+"debt_fv_bn": 23.09,
+"positions": 478,
+"wavg_mark": 97.7,
+"below90": 4.5,
+"below80": 2.2,
+"pik": 12.8,
+"pik_at_par": 10.2,
+"na_cost": 0.79,
+"na_fv": 0.38,
+"vs_peers": -0.4,
+"shared_n": 119,
+"stressed_pct": 1.7,
+"lien_disclosed": false,
+"url": "https://www.sec.gov/Archives/edgar/data/1838126/000162828026073736/hps-20260930.htm"
+},
+{
+"id": "OCIC",
+"name": "Blue Owl Credit Income Corp",
+"manager": "Blue Owl",
+"type": "non-traded",
+"debt_fv_bn": 32.49,
+"positions": 386,
+"wavg_mark": 97.5,
+"below90": 5.7,
+"below80": 2.6,
+"pik": 9.8,
+"pik_at_par": 6.3,
+"na_cost": 0.39,
+"na_fv": 0.2,
+"vs_peers": -0.06,
+"shared_n": 113,
+"stressed_pct": 2.1,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1812554/000181255426000060/orcic-20260930.htm"
+},
+{
+"id": "OTIC",
+"name": "Blue Owl Technology Income Corp",
+"manager": "Blue Owl",
+"type": "non-traded",
+"debt_fv_bn": 4.69,
+"positions": 176,
+"wavg_mark": 95.5,
+"below90": 11.5,
+"below80": 6.4,
+"pik": 14.6,
+"pik_at_par": 8.3,
+"na_cost": 0.4,
+"na_fv": 0.21,
+"vs_peers": -0.15,
+"shared_n": 62,
+"stressed_pct": 5.1,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1869453/000186945326000066/ortic-20260930.htm"
+},
+{
+"id": "ASIF",
+"name": "Ares Strategic Income Fund",
+"manager": "Ares",
+"type": "non-traded",
+"debt_fv_bn": 19.8,
+"positions": 884,
+"wavg_mark": 96.7,
+"below90": 7.8,
+"below80": 4.9,
+"pik": 9.3,
+"pik_at_par": 5.3,
+"na_cost": 0.47,
+"na_fv": 0.24,
+"vs_peers": -0.11,
+"shared_n": 106,
+"stressed_pct": 1.9,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1918712/000162828026071717/asif-20260930.htm"
+},
+{
+"id": "NHPIF",
+"name": "North Haven Private Income Fund",
+"manager": "Morgan Stanley",
+"type": "non-traded",
+"debt_fv_bn": 6.01,
+"positions": 602,
+"wavg_mark": 96.6,
+"below90": 6.3,
+"below80": 3.7,
+"pik": 10.1,
+"pik_at_par": 4.0,
+"na_cost": 1.37,
+"na_fv": 0.54,
+"vs_peers": 0.04,
+"shared_n": 124,
+"stressed_pct": 4.0,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1851322/000119312526455605/ck0001851322-20260930.htm"
+},
+{
+"id": "BDEBT",
+"name": "BlackRock Private Credit Fund",
+"manager": "BlackRock",
+"type": "non-traded",
+"debt_fv_bn": 2.5,
+"positions": 390,
+"wavg_mark": 98.0,
+"below90": 4.9,
+"below80": 0.9,
+"pik": 3.2,
+"pik_at_par": 2.8,
+"na_cost": 0.12,
+"na_fv": 0.01,
+"vs_peers": -0.19,
+"shared_n": 106,
+"stressed_pct": 0.8,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1902649/000119312526451070/ck0001902649-20260930.htm"
+},
+{
+"id": "GCRED",
+"name": "Golub Capital Private Credit Fund",
+"manager": "Golub",
+"type": "non-traded",
+"debt_fv_bn": 8.87,
+"positions": 686,
+"wavg_mark": 98.2,
+"below90": 2.8,
+"below80": 1.2,
+"pik": 18.8,
+"pik_at_par": 15.1,
+"na_cost": 0.28,
+"na_fv": 0.16,
+"vs_peers": 0.52,
+"shared_n": 109,
+"stressed_pct": 2.1,
+"lien_disclosed": true,
+"url": "https://www.sec.gov/Archives/edgar/data/1930087/000193008726000131/gcred-20260930.htm"
+},
+{
+"id": "KFIT",
+"name": "KKR FS Income Trust",
+"manager": "KKR / FS",
+"type": "non-traded",
+"debt_fv_bn": 2.89,
+"positions": 390,
+"wavg_mark": 98.9,
+"below90": 1.5,
+"below80": 0.0,
+"pik": 0.2,
+"pik_at_par": 0.2,
+"na_cost": 0.0,
+"na_fv": 0.0,
+"vs_peers": 0.38,
+"shared_n": 16,
+"stressed_pct": 0.0,
+"lien_disclosed": false,
+"url": "https://www.sec.gov/Archives/edgar/data/1930679/000162828026073181/kfit-20260930.htm"
+}
+],
+"dispersion": [
+{
+"issuer": "Curia Global, Inc.",
+"gap": 62.9,
+"hi": 71.9,
+"lo": 9.0,
+"n": 2,
+"par": 349.7,
+"all": false,
+"h": [
+{
+"f": "ADS",
+"m": 71.9,
+"p": 245.4,
+"na": false,
+"d": true
+},
+{
+"f": "BCRED",
+"m": 9.0,
+"p": 104.3,
+"na": true,
+"d": false
+}
+]
+},
+{
+"issuer": "FPG Intermediate Holdco, LLC",
+"gap": 48.9,
+"hi": 85.2,
+"lo": 36.3,
+"n": 2,
+"par": 13.6,
+"all": true,
+"h": [
+{
+"f": "GBDC",
+"m": 85.2,
+"p": 10.1,
+"na": true,
+"d": true
+},
+{
+"f": "NHPIF",
+"m": 36.3,
+"p": 3.4,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "BW Holding, Inc.",
+"gap": 41.5,
+"hi": 41.5,
+"lo": 0.0,
+"n": 2,
+"par": 37.5,
+"all": true,
+"h": [
+{
+"f": "ASIF",
+"m": 41.5,
+"p": 16.9,
+"na": false,
+"d": true
+},
+{
+"f": "TCPC",
+"m": 0.0,
+"p": 20.6,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "Material Holdings, LLC",
+"gap": 35.3,
+"hi": 60.8,
+"lo": 25.5,
+"n": 3,
+"par": 380.4,
+"all": false,
+"h": [
+{
+"f": "CGBD",
+"m": 60.8,
+"p": 15.5,
+"na": true,
+"d": true
+},
+{
+"f": "BXSL",
+"m": 51.4,
+"p": 30.2,
+"na": true,
+"d": false
+},
+{
+"f": "BCRED",
+"m": 51.4,
+"p": 326.0,
+"na": true,
+"d": false
+},
+{
+"f": "ADS",
+"m": 25.5,
+"p": 8.7,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "KWOR Intermediate I, Inc. (dba Alacrity Solutions)",
+"gap": 33.0,
+"hi": 94.0,
+"lo": 61.0,
+"n": 2,
+"par": 12.3,
+"all": true,
+"h": [
+{
+"f": "OCIC",
+"m": 94.0,
+"p": 6.9,
+"na": false,
+"d": true
+},
+{
+"f": "NHPIF",
+"m": 61.0,
+"p": 5.4,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "Vermont Aus Pty Ltd",
+"gap": 30.4,
+"hi": 100.0,
+"lo": 69.6,
+"n": 2,
+"par": 20.5,
+"all": true,
+"h": [
+{
+"f": "GBDC",
+"m": 100.0,
+"p": 18.4,
+"na": false,
+"d": true
+},
+{
+"f": "OBDC",
+"m": 69.6,
+"p": 2.1,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "1596213 B.C. Ltd.",
+"gap": 29.7,
+"hi": 99.4,
+"lo": 69.7,
+"n": 2,
+"par": 36.4,
+"all": true,
+"h": [
+{
+"f": "ARCC",
+"m": 99.4,
+"p": 16.5,
+"na": false,
+"d": true
+},
+{
+"f": "OBDC",
+"m": 69.7,
+"p": 19.9,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "VS Buyer, LLC",
+"gap": 28.7,
+"hi": 97.6,
+"lo": 68.9,
+"n": 2,
+"par": 15.1,
+"all": false,
+"h": [
+{
+"f": "GCRED",
+"m": 97.6,
+"p": 11.8,
+"na": false,
+"d": true
+},
+{
+"f": "BCRED",
+"m": 68.9,
+"p": 3.3,
+"na": false,
+"d": false
+}
+]
+},
+{
+"issuer": "Conga Corp.",
+"gap": 26.9,
+"hi": 100.0,
+"lo": 73.1,
+"n": 2,
+"par": 22.4,
+"all": false,
+"h": [
+{
+"f": "BCRED",
+"m": 100.0,
+"p": 14.7,
+"na": false,
+"d": false
+},
+{
+"f": "ADS",
+"m": 73.1,
+"p": 7.7,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "Securonix, Inc.",
+"gap": 25.3,
+"hi": 73.1,
+"lo": 47.8,
+"n": 2,
+"par": 158.6,
+"all": true,
+"h": [
+{
+"f": "OBDC",
+"m": 73.1,
+"p": 1.9,
+"na": false,
+"d": true
+},
+{
+"f": "OTF",
+"m": 73.1,
+"p": 45.4,
+"na": false,
+"d": true
+},
+{
+"f": "OCIC",
+"m": 73.1,
+"p": 34.1,
+"na": false,
+"d": true
+},
+{
+"f": "OTIC",
+"m": 73.1,
+"p": 22.7,
+"na": false,
+"d": true
+},
+{
+"f": "MSDL",
+"m": 47.8,
+"p": 22.4,
+"na": false,
+"d": true
+},
+{
+"f": "NHPIF",
+"m": 47.8,
+"p": 32.1,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "BPG Holdings IV Corp",
+"gap": 22.5,
+"hi": 62.4,
+"lo": 39.9,
+"n": 2,
+"par": 55.0,
+"all": true,
+"h": [
+{
+"f": "BBDC",
+"m": 62.4,
+"p": 15.4,
+"na": true,
+"d": true
+},
+{
+"f": "MSDL",
+"m": 39.9,
+"p": 12.2,
+"na": true,
+"d": true
+},
+{
+"f": "NHPIF",
+"m": 39.9,
+"p": 27.4,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "Sorenson Communications LLC",
+"gap": 21.9,
+"hi": 98.8,
+"lo": 76.9,
+"n": 2,
+"par": 93.6,
+"all": false,
+"h": [
+{
+"f": "OCSL",
+"m": 98.8,
+"p": 40.4,
+"na": false,
+"d": true
+},
+{
+"f": "FSK",
+"m": 76.9,
+"p": 53.2,
+"na": false,
+"d": false
+}
+]
+},
+{
+"issuer": "Streamland Media Midco LLC",
+"gap": 18.9,
+"hi": 34.4,
+"lo": 15.5,
+"n": 2,
+"par": 48.0,
+"all": true,
+"h": [
+{
+"f": "GSBD",
+"m": 34.4,
+"p": 44.4,
+"na": true,
+"d": true
+},
+{
+"f": "BDEBT",
+"m": 15.5,
+"p": 3.6,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "Central Parent LLC",
+"gap": 17.5,
+"hi": 69.8,
+"lo": 52.3,
+"n": 4,
+"par": 74.0,
+"all": false,
+"h": [
+{
+"f": "HLEND",
+"m": 69.8,
+"p": 18.2,
+"na": false,
+"d": false
+},
+{
+"f": "BDEBT",
+"m": 69.8,
+"p": 1.0,
+"na": false,
+"d": true
+},
+{
+"f": "ASIF",
+"m": 68.5,
+"p": 15.9,
+"na": false,
+"d": true
+},
+{
+"f": "OTIC",
+"m": 52.3,
+"p": 38.9,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "Any Hour, LLC",
+"gap": 16.4,
+"hi": 83.0,
+"lo": 66.6,
+"n": 2,
+"par": 98.0,
+"all": true,
+"h": [
+{
+"f": "GCRED",
+"m": 83.7,
+"p": 42.3,
+"na": true,
+"d": true
+},
+{
+"f": "GBDC",
+"m": 80.9,
+"p": 14.0,
+"na": true,
+"d": true
+},
+{
+"f": "MSDL",
+"m": 66.6,
+"p": 27.8,
+"na": false,
+"d": true
+},
+{
+"f": "NHPIF",
+"m": 66.6,
+"p": 13.9,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "US INFRA SVCS Buyer, LLC",
+"gap": 15.6,
+"hi": 31.0,
+"lo": 15.4,
+"n": 2,
+"par": 29.9,
+"all": true,
+"h": [
+{
+"f": "CGBD",
+"m": 31.0,
+"p": 11.3,
+"na": true,
+"d": true
+},
+{
+"f": "MSDL",
+"m": 15.4,
+"p": 18.6,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "Vision Solutions, Inc.1",
+"gap": 14.8,
+"hi": 81.0,
+"lo": 66.2,
+"n": 2,
+"par": 122.8,
+"all": false,
+"h": [
+{
+"f": "NHPIF",
+"m": 81.0,
+"p": 3.3,
+"na": false,
+"d": true
+},
+{
+"f": "BCRED",
+"m": 66.2,
+"p": 119.5,
+"na": false,
+"d": false
+}
+]
+},
+{
+"issuer": "NBG Acquisition Corp.",
+"gap": 14.5,
+"hi": 82.9,
+"lo": 68.4,
+"n": 2,
+"par": 83.0,
+"all": false,
+"h": [
+{
+"f": "GCRED",
+"m": 83.0,
+"p": 18.9,
+"na": false,
+"d": true
+},
+{
+"f": "GBDC",
+"m": 82.9,
+"p": 36.0,
+"na": false,
+"d": true
+},
+{
+"f": "HLEND",
+"m": 68.4,
+"p": 28.1,
+"na": false,
+"d": false
+}
+]
+},
+{
+"issuer": "Confluence Technologies, Inc.",
+"gap": 13.8,
+"hi": 97.0,
+"lo": 83.2,
+"n": 2,
+"par": 32.6,
+"all": false,
+"h": [
+{
+"f": "BXSL",
+"m": 97.0,
+"p": 2.2,
+"na": false,
+"d": false
+},
+{
+"f": "BCRED",
+"m": 97.0,
+"p": 19.9,
+"na": false,
+"d": false
+},
+{
+"f": "NMFC",
+"m": 83.2,
+"p": 10.5,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "WebPT, Inc.",
+"gap": 12.7,
+"hi": 81.5,
+"lo": 68.8,
+"n": 2,
+"par": 34.8,
+"all": true,
+"h": [
+{
+"f": "GSBD",
+"m": 81.5,
+"p": 33.8,
+"na": false,
+"d": true
+},
+{
+"f": "GBDC",
+"m": 68.8,
+"p": 1.0,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "ICIMS, Inc.",
+"gap": 12.5,
+"hi": 97.5,
+"lo": 85.0,
+"n": 7,
+"par": 160.2,
+"all": true,
+"h": [
+{
+"f": "MSDL",
+"m": 97.8,
+"p": 7.1,
+"na": false,
+"d": true
+},
+{
+"f": "NHPIF",
+"m": 97.4,
+"p": 17.3,
+"na": false,
+"d": true
+},
+{
+"f": "GBDC",
+"m": 93.9,
+"p": 12.6,
+"na": false,
+"d": true
+},
+{
+"f": "CGBD",
+"m": 93.6,
+"p": 28.6,
+"na": false,
+"d": true
+},
+{
+"f": "OCSL",
+"m": 92.4,
+"p": 30.2,
+"na": false,
+"d": true
+},
+{
+"f": "NMFC",
+"m": 91.9,
+"p": 9.0,
+"na": false,
+"d": true
+},
+{
+"f": "GSBD",
+"m": 91.0,
+"p": 47.4,
+"na": false,
+"d": true
+},
+{
+"f": "BDEBT",
+"m": 85.3,
+"p": 1.2,
+"na": false,
+"d": true
+},
+{
+"f": "TCPC",
+"m": 85.0,
+"p": 6.8,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "New Era Technology LLC",
+"gap": 11.9,
+"hi": 83.0,
+"lo": 71.1,
+"n": 3,
+"par": 38.7,
+"all": false,
+"h": [
+{
+"f": "MFIC",
+"m": 83.0,
+"p": 14.4,
+"na": false,
+"d": true
+},
+{
+"f": "HLEND",
+"m": 76.3,
+"p": 8.4,
+"na": false,
+"d": false
+},
+{
+"f": "FSK",
+"m": 71.1,
+"p": 15.9,
+"na": true,
+"d": false
+}
+]
+},
+{
+"issuer": "Khoros, LLC (Lithium)",
+"gap": 11.7,
+"hi": 95.2,
+"lo": 83.5,
+"n": 3,
+"par": 31.0,
+"all": true,
+"h": [
+{
+"f": "TSLX",
+"m": 95.2,
+"p": 11.4,
+"na": false,
+"d": true
+},
+{
+"f": "GSBD",
+"m": 95.0,
+"p": 18.6,
+"na": false,
+"d": true
+},
+{
+"f": "TCPC",
+"m": 83.5,
+"p": 1.0,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "Triple Lift, Inc.",
+"gap": 11.5,
+"hi": 98.5,
+"lo": 87.0,
+"n": 3,
+"par": 247.6,
+"all": false,
+"h": [
+{
+"f": "GBDC",
+"m": 98.5,
+"p": 8.7,
+"na": false,
+"d": true
+},
+{
+"f": "GCRED",
+"m": 98.5,
+"p": 11.1,
+"na": false,
+"d": true
+},
+{
+"f": "MSDL",
+"m": 97.0,
+"p": 26.5,
+"na": false,
+"d": true
+},
+{
+"f": "NHPIF",
+"m": 97.0,
+"p": 15.9,
+"na": false,
+"d": true
+},
+{
+"f": "BXSL",
+"m": 87.0,
+"p": 59.9,
+"na": false,
+"d": false
+},
+{
+"f": "BCRED",
+"m": 87.0,
+"p": 125.5,
+"na": false,
+"d": false
+}
+]
+},
+{
+"issuer": "ATX Networks Corp",
+"gap": 11.4,
+"hi": 61.4,
+"lo": 50.0,
+"n": 2,
+"par": 138.4,
+"all": false,
+"h": [
+{
+"f": "FSK",
+"m": 61.4,
+"p": 137.3,
+"na": true,
+"d": false
+},
+{
+"f": "GSBD",
+"m": 50.0,
+"p": 1.1,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "Radiate Holdco LLC",
+"gap": 11.2,
+"hi": 99.8,
+"lo": 88.6,
+"n": 2,
+"par": 41.2,
+"all": true,
+"h": [
+{
+"f": "ASIF",
+"m": 99.8,
+"p": 13.3,
+"na": false,
+"d": true
+},
+{
+"f": "ADS",
+"m": 88.6,
+"p": 27.9,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "Cloudera, Inc.",
+"gap": 11.0,
+"hi": 93.5,
+"lo": 82.5,
+"n": 4,
+"par": 138.4,
+"all": false,
+"h": [
+{
+"f": "NMFC",
+"m": 93.5,
+"p": 23.5,
+"na": false,
+"d": true
+},
+{
+"f": "BDEBT",
+"m": 93.5,
+"p": 2.0,
+"na": false,
+"d": true
+},
+{
+"f": "NHPIF",
+"m": 92.8,
+"p": 7.3,
+"na": false,
+"d": true
+},
+{
+"f": "BCRED",
+"m": 82.5,
+"p": 105.6,
+"na": false,
+"d": false
+}
+]
+},
+{
+"issuer": "ERC Topco Holdings, LLC",
+"gap": 10.3,
+"hi": 87.9,
+"lo": 77.6,
+"n": 2,
+"par": 19.6,
+"all": false,
+"h": [
+{
+"f": "GBDC",
+"m": 87.9,
+"p": 9.8,
+"na": false,
+"d": true
+},
+{
+"f": "HLEND",
+"m": 77.6,
+"p": 9.8,
+"na": false,
+"d": false
+}
+]
+},
+{
+"issuer": "User Zoom Technologies, Inc.",
+"gap": 10.3,
+"hi": 93.8,
+"lo": 83.5,
+"n": 2,
+"par": 62.9,
+"all": false,
+"h": [
+{
+"f": "MSDL",
+"m": 93.8,
+"p": 42.2,
+"na": false,
+"d": true
+},
+{
+"f": "HLEND",
+"m": 83.5,
+"p": 20.7,
+"na": false,
+"d": false
+}
+]
+},
+{
+"issuer": "Flash Charm, Inc.",
+"gap": 10.3,
+"hi": 88.3,
+"lo": 78.0,
+"n": 2,
+"par": 55.8,
+"all": false,
+"h": [
+{
+"f": "NMFC",
+"m": 88.3,
+"p": 10.4,
+"na": false,
+"d": true
+},
+{
+"f": "BCRED",
+"m": 78.0,
+"p": 45.4,
+"na": false,
+"d": false
+}
+]
+}
+],
+"nad": [
+{
+"issuer": "New Era Technology LLC",
+"h": [
+{
+"f": "MFIC",
+"m": 83.0,
+"p": 14.4,
+"na": false,
+"d": true
+},
+{
+"f": "HLEND",
+"m": 76.3,
+"p": 8.4,
+"na": false,
+"d": false
+},
+{
+"f": "FSK",
+"m": 71.1,
+"p": 15.9,
+"na": true,
+"d": false
+}
+]
+},
+{
+"issuer": "Any Hour, LLC",
+"h": [
+{
+"f": "GCRED",
+"m": 83.7,
+"p": 42.3,
+"na": true,
+"d": true
+},
+{
+"f": "GBDC",
+"m": 80.9,
+"p": 14.0,
+"na": true,
+"d": true
+},
+{
+"f": "MSDL",
+"m": 66.6,
+"p": 27.8,
+"na": false,
+"d": true
+},
+{
+"f": "NHPIF",
+"m": 66.6,
+"p": 13.9,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "Wineshipping.com LLC",
+"h": [
+{
+"f": "GBDC",
+"m": 72.0,
+"p": 12.3,
+"na": true,
+"d": true
+},
+{
+"f": "CGBD",
+"m": 63.9,
+"p": 19.1,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "WebPT, Inc.",
+"h": [
+{
+"f": "GSBD",
+"m": 81.5,
+"p": 33.8,
+"na": false,
+"d": true
+},
+{
+"f": "GBDC",
+"m": 68.8,
+"p": 1.0,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "BW Holding, Inc.",
+"h": [
+{
+"f": "ASIF",
+"m": 41.5,
+"p": 16.9,
+"na": false,
+"d": true
+},
+{
+"f": "TCPC",
+"m": 0.0,
+"p": 20.6,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "Alpine Acquisition Corp II",
+"h": [
+{
+"f": "MSDL",
+"m": 100.0,
+"p": 3.8,
+"na": false,
+"d": true
+},
+{
+"f": "CGBD",
+"m": 100.0,
+"p": 6.6,
+"na": false,
+"d": true
+},
+{
+"f": "NHPIF",
+"m": 100.0,
+"p": 9.9,
+"na": false,
+"d": true
+},
+{
+"f": "TCPC",
+"m": 99.3,
+"p": 6.3,
+"na": false,
+"d": true
+},
+{
+"f": "BDEBT",
+"m": 99.3,
+"p": 1.0,
+"na": false,
+"d": true
+},
+{
+"f": "ADS",
+"m": 98.1,
+"p": 1.4,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "CFS Management, LLC",
+"h": [
+{
+"f": "GSBD",
+"m": 83.5,
+"p": 27.6,
+"na": true,
+"d": true
+},
+{
+"f": "NMFC",
+"m": 82.5,
+"p": 16.2,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "LogRhythm, Inc.",
+"h": [
+{
+"f": "NMFC",
+"m": 81.6,
+"p": 4.2,
+"na": true,
+"d": true
+},
+{
+"f": "MSDL",
+"m": 78.8,
+"p": 9.6,
+"na": true,
+"d": true
+},
+{
+"f": "NHPIF",
+"m": 78.8,
+"p": 7.2,
+"na": false,
+"d": true
+},
+{
+"f": "OTF",
+"m": 73.0,
+"p": 5.1,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "Cornerstone Building Brands, Inc.",
+"h": [
+{
+"f": "BCRED",
+"m": 41.8,
+"p": 3.9,
+"na": false,
+"d": false
+},
+{
+"f": "CGBD",
+"m": 38.3,
+"p": 10.9,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "Curia Global, Inc.",
+"h": [
+{
+"f": "ADS",
+"m": 71.9,
+"p": 245.4,
+"na": false,
+"d": true
+},
+{
+"f": "BCRED",
+"m": 9.0,
+"p": 104.3,
+"na": true,
+"d": false
+}
+]
+},
+{
+"issuer": "Cast & Crew Payroll, LLC",
+"h": [
+{
+"f": "BCRED",
+"m": 30.2,
+"p": 36.1,
+"na": false,
+"d": false
+},
+{
+"f": "GCRED",
+"m": 30.2,
+"p": 2.4,
+"na": true,
+"d": true
+}
+]
+}
+],
+"stressed": [
+{
+"issuer": "Navigator Acquiror, Inc.",
+"lo": 70.2,
+"hi": 70.2,
+"nf": 2,
+"nm": 1,
+"par": 845.9,
+"na": true,
+"h": [
+{
+"f": "BCRED",
+"m": 70.2,
+"p": 574.2,
+"na": true,
+"d": false
+},
+{
+"f": "BXSL",
+"m": 70.2,
+"p": 271.7,
+"na": true,
+"d": false
+}
+]
+},
+{
+"issuer": "Discovery Education, Inc.",
+"lo": 70.0,
+"hi": 70.0,
+"nf": 2,
+"nm": 1,
+"par": 807.5,
+"na": true,
+"h": [
+{
+"f": "BCRED",
+"m": 70.0,
+"p": 764.4,
+"na": true,
+"d": false
+},
+{
+"f": "BXSL",
+"m": 70.0,
+"p": 43.1,
+"na": true,
+"d": false
+}
+]
+},
+{
+"issuer": "Nintex Topco, Limited",
+"lo": 75.8,
+"hi": 75.8,
+"nf": 2,
+"nm": 1,
+"par": 742.5,
+"na": false,
+"h": [
+{
+"f": "BCRED",
+"m": 75.8,
+"p": 708.6,
+"na": false,
+"d": false
+},
+{
+"f": "BXSL",
+"m": 75.8,
+"p": 33.9,
+"na": false,
+"d": false
+}
+]
+},
+{
+"issuer": "Plasma Buyer LLC (dba PathGroup)",
+"lo": 43.3,
+"hi": 53.0,
+"nf": 6,
+"nm": 4,
+"par": 409.0,
+"na": true,
+"h": [
+{
+"f": "OCIC",
+"m": 45.2,
+"p": 143.5,
+"na": true,
+"d": true
+},
+{
+"f": "BCRED",
+"m": 53.0,
+"p": 124.4,
+"na": true,
+"d": false
+},
+{
+"f": "HLEND",
+"m": 43.3,
+"p": 107.5,
+"na": true,
+"d": false
+},
+{
+"f": "OTIC",
+"m": 45.2,
+"p": 22.1,
+"na": true,
+"d": true
+},
+{
+"f": "GBDC",
+"m": 47.6,
+"p": 9.8,
+"na": true,
+"d": true
+},
+{
+"f": "OBDC",
+"m": 43.5,
+"p": 1.7,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "Material Holdings, LLC",
+"lo": 25.5,
+"hi": 60.8,
+"nf": 4,
+"nm": 3,
+"par": 380.4,
+"na": true,
+"h": [
+{
+"f": "BCRED",
+"m": 51.4,
+"p": 326.0,
+"na": true,
+"d": false
+},
+{
+"f": "BXSL",
+"m": 51.4,
+"p": 30.2,
+"na": true,
+"d": false
+},
+{
+"f": "CGBD",
+"m": 60.8,
+"p": 15.5,
+"na": true,
+"d": true
+},
+{
+"f": "ADS",
+"m": 25.5,
+"p": 8.7,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "Curia Global, Inc.",
+"lo": 9.0,
+"hi": 71.9,
+"nf": 2,
+"nm": 2,
+"par": 349.7,
+"na": true,
+"h": [
+{
+"f": "ADS",
+"m": 71.9,
+"p": 245.4,
+"na": false,
+"d": true
+},
+{
+"f": "BCRED",
+"m": 9.0,
+"p": 104.3,
+"na": true,
+"d": false
+}
+]
+},
+{
+"issuer": "Kellermeyer Bergensons Services LLC",
+"lo": 69.1,
+"hi": 69.1,
+"nf": 1,
+"nm": 1,
+"par": 345.7,
+"na": true,
+"h": [
+{
+"f": "FSK",
+"m": 69.1,
+"p": 345.7,
+"na": true,
+"d": false
+}
+]
+},
+{
+"issuer": "GI Ranger Intermediate LLC",
+"lo": 76.1,
+"hi": 83.7,
+"nf": 7,
+"nm": 3,
+"par": 271.9,
+"na": false,
+"h": [
+{
+"f": "BCRED",
+"m": 83.7,
+"p": 154.0,
+"na": false,
+"d": false
+},
+{
+"f": "OTF",
+"m": 76.1,
+"p": 28.5,
+"na": false,
+"d": true
+},
+{
+"f": "OBDC",
+"m": 76.1,
+"p": 26.3,
+"na": false,
+"d": true
+},
+{
+"f": "OCIC",
+"m": 76.1,
+"p": 25.7,
+"na": false,
+"d": true
+},
+{
+"f": "BXSL",
+"m": 83.7,
+"p": 17.1,
+"na": false,
+"d": false
+},
+{
+"f": "ARCC",
+"m": 81.5,
+"p": 16.2,
+"na": false,
+"d": true
+},
+{
+"f": "OTIC",
+"m": 76.2,
+"p": 4.1,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "Pluralsight, LLC",
+"lo": 35.3,
+"hi": 39.5,
+"nf": 8,
+"nm": 5,
+"par": 231.5,
+"na": true,
+"h": [
+{
+"f": "OTF",
+"m": 36.3,
+"p": 69.8,
+"na": true,
+"d": true
+},
+{
+"f": "OBDC",
+"m": 36.3,
+"p": 52.6,
+"na": true,
+"d": true
+},
+{
+"f": "OCSL",
+"m": 36.1,
+"p": 35.3,
+"na": true,
+"d": true
+},
+{
+"f": "GSBD",
+"m": 39.5,
+"p": 33.4,
+"na": true,
+"d": true
+},
+{
+"f": "TCPC",
+"m": 35.3,
+"p": 19.9,
+"na": true,
+"d": true
+},
+{
+"f": "GBDC",
+"m": 38.7,
+"p": 13.7,
+"na": true,
+"d": true
+},
+{
+"f": "GCRED",
+"m": 38.7,
+"p": 4.1,
+"na": true,
+"d": true
+},
+{
+"f": "OCIC",
+"m": 36.3,
+"p": 2.7,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "Project Leopard Holdings, Inc.",
+"lo": 54.1,
+"hi": 54.7,
+"nf": 3,
+"nm": 2,
+"par": 193.3,
+"na": false,
+"h": [
+{
+"f": "BCRED",
+"m": 54.7,
+"p": 164.9,
+"na": false,
+"d": false
+},
+{
+"f": "NHPIF",
+"m": 54.1,
+"p": 22.4,
+"na": false,
+"d": true
+},
+{
+"f": "MSDL",
+"m": 54.1,
+"p": 6.0,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "Acrisure, LLC",
+"lo": 77.8,
+"hi": 81.1,
+"nf": 8,
+"nm": 6,
+"par": 193.1,
+"na": false,
+"h": [
+{
+"f": "OCIC",
+"m": 80.2,
+"p": 70.6,
+"na": false,
+"d": true
+},
+{
+"f": "ASIF",
+"m": 78.0,
+"p": 52.0,
+"na": false,
+"d": true
+},
+{
+"f": "OTF",
+"m": 80.2,
+"p": 24.9,
+"na": false,
+"d": true
+},
+{
+"f": "GCRED",
+"m": 80.3,
+"p": 19.9,
+"na": false,
+"d": true
+},
+{
+"f": "OBDC",
+"m": 80.2,
+"p": 12.7,
+"na": false,
+"d": true
+},
+{
+"f": "ADS",
+"m": 77.8,
+"p": 4.9,
+"na": false,
+"d": true
+},
+{
+"f": "NHPIF",
+"m": 80.2,
+"p": 4.9,
+"na": false,
+"d": true
+},
+{
+"f": "OCSL",
+"m": 81.1,
+"p": 3.2,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "National Dentex Labs LLC (fka Barracuda Dental LLC)",
+"lo": 34.3,
+"hi": 34.3,
+"nf": 1,
+"nm": 1,
+"par": 188.8,
+"na": true,
+"h": [
+{
+"f": "OBDC",
+"m": 34.3,
+"p": 188.8,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "Barracuda Parent, LLC",
+"lo": 69.8,
+"hi": 83.0,
+"nf": 6,
+"nm": 3,
+"par": 170.7,
+"na": false,
+"h": [
+{
+"f": "OTIC",
+"m": 72.9,
+"p": 50.9,
+"na": false,
+"d": true
+},
+{
+"f": "OCIC",
+"m": 75.3,
+"p": 48.0,
+"na": false,
+"d": true
+},
+{
+"f": "OTF",
+"m": 73.5,
+"p": 43.1,
+"na": false,
+"d": true
+},
+{
+"f": "OCSL",
+"m": 83.0,
+"p": 15.4,
+"na": false,
+"d": true
+},
+{
+"f": "OBDC",
+"m": 69.8,
+"p": 12.6,
+"na": false,
+"d": true
+},
+{
+"f": "BDEBT",
+"m": 70.8,
+"p": 0.7,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "Securonix, Inc.",
+"lo": 47.8,
+"hi": 73.1,
+"nf": 6,
+"nm": 2,
+"par": 158.6,
+"na": false,
+"h": [
+{
+"f": "OTF",
+"m": 73.1,
+"p": 45.4,
+"na": false,
+"d": true
+},
+{
+"f": "OCIC",
+"m": 73.1,
+"p": 34.1,
+"na": false,
+"d": true
+},
+{
+"f": "NHPIF",
+"m": 47.8,
+"p": 32.1,
+"na": false,
+"d": true
+},
+{
+"f": "OTIC",
+"m": 73.1,
+"p": 22.7,
+"na": false,
+"d": true
+},
+{
+"f": "MSDL",
+"m": 47.8,
+"p": 22.4,
+"na": false,
+"d": true
+},
+{
+"f": "OBDC",
+"m": 73.1,
+"p": 1.9,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "American Restoration Holdings, LLC",
+"lo": 70.1,
+"hi": 79.4,
+"nf": 4,
+"nm": 2,
+"par": 153.1,
+"na": false,
+"h": [
+{
+"f": "BCRED",
+"m": 79.4,
+"p": 92.7,
+"na": false,
+"d": false
+},
+{
+"f": "ADS",
+"m": 70.1,
+"p": 23.8,
+"na": false,
+"d": true
+},
+{
+"f": "MFIC",
+"m": 72.5,
+"p": 21.0,
+"na": false,
+"d": true
+},
+{
+"f": "BXSL",
+"m": 79.4,
+"p": 15.6,
+"na": false,
+"d": false
+}
+]
+},
+{
+"issuer": "L&S Mechanical Acquisition, LLC",
+"lo": 73.0,
+"hi": 73.0,
+"nf": 2,
+"nm": 1,
+"par": 147.8,
+"na": false,
+"h": [
+{
+"f": "BCRED",
+"m": 73.0,
+"p": 133.0,
+"na": false,
+"d": false
+},
+{
+"f": "BXSL",
+"m": 73.0,
+"p": 14.8,
+"na": false,
+"d": false
+}
+]
+},
+{
+"issuer": "BP Purchaser, LLC",
+"lo": 79.0,
+"hi": 87.0,
+"nf": 5,
+"nm": 3,
+"par": 147.6,
+"na": false,
+"h": [
+{
+"f": "BCRED",
+"m": 87.0,
+"p": 60.0,
+"na": false,
+"d": false
+},
+{
+"f": "NHPIF",
+"m": 79.5,
+"p": 34.0,
+"na": false,
+"d": true
+},
+{
+"f": "HLEND",
+"m": 79.0,
+"p": 28.4,
+"na": false,
+"d": false
+},
+{
+"f": "MSDL",
+"m": 79.4,
+"p": 17.7,
+"na": false,
+"d": true
+},
+{
+"f": "BXSL",
+"m": 87.0,
+"p": 7.5,
+"na": false,
+"d": false
+}
+]
+},
+{
+"issuer": "Altice USA CSC Holdings, LLC",
+"lo": 48.2,
+"hi": 48.2,
+"nf": 1,
+"nm": 1,
+"par": 139.0,
+"na": true,
+"h": [
+{
+"f": "ADS",
+"m": 48.2,
+"p": 139.0,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "ATX Networks Corp",
+"lo": 50.0,
+"hi": 61.4,
+"nf": 2,
+"nm": 2,
+"par": 138.4,
+"na": true,
+"h": [
+{
+"f": "FSK",
+"m": 61.4,
+"p": 137.3,
+"na": true,
+"d": false
+},
+{
+"f": "GSBD",
+"m": 50.0,
+"p": 1.1,
+"na": true,
+"d": true
+}
+]
+},
+{
+"issuer": "Cornerstone OnDemand, Inc. and Sunshine Software Holdings, Inc.",
+"lo": 62.3,
+"hi": 62.5,
+"nf": 2,
+"nm": 1,
+"par": 133.7,
+"na": false,
+"h": [
+{
+"f": "ASIF",
+"m": 62.5,
+"p": 107.7,
+"na": false,
+"d": true
+},
+{
+"f": "ARCC",
+"m": 62.3,
+"p": 26.0,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "3Pillar Global Inc",
+"lo": 72.0,
+"hi": 72.0,
+"nf": 1,
+"nm": 1,
+"par": 130.4,
+"na": true,
+"h": [
+{
+"f": "FSK",
+"m": 72.0,
+"p": 130.4,
+"na": true,
+"d": false
+}
+]
+},
+{
+"issuer": "dentalcorp Health Services Ltd. (fka Aryeh Bidco Investment Ltd.)",
+"lo": 70.9,
+"hi": 70.9,
+"nf": 1,
+"nm": 1,
+"par": 126.1,
+"na": false,
+"h": [
+{
+"f": "OBDC",
+"m": 70.9,
+"p": 126.1,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "Vision Solutions, Inc.1",
+"lo": 66.2,
+"hi": 81.0,
+"nf": 2,
+"nm": 2,
+"par": 122.8,
+"na": false,
+"h": [
+{
+"f": "BCRED",
+"m": 66.2,
+"p": 119.5,
+"na": false,
+"d": false
+},
+{
+"f": "NHPIF",
+"m": 81.0,
+"p": 3.3,
+"na": false,
+"d": true
+}
+]
+},
+{
+"issuer": "Windows Acquisition Holdings, Inc.",
+"lo": 78.0,
+"hi": 78.0,
+"nf": 2,
+"nm": 1,
+"par": 122.6,
+"na": false,
+"h": [
+{
+"f": "BCRED",
+"m": 78.0,
+"p": 69.8,
+"na": false,
+"d": false
+},
+{
+"f": "BXSL",
+"m": 78.0,
+"p": 52.8,
+"na": false,
+"d": false
+}
+]
+},
+{
+"issuer": "Lionbridge Technologies Inc",
+"lo": 53.0,
+"hi": 53.0,
+"nf": 1,
+"nm": 1,
+"par": 121.2,
+"na": true,
+"h": [
+{
+"f": "FSK",
+"m": 53.0,
+"p": 121.2,
+"na": true,
+"d": false
+}
+]
+}
+],
+"filings": [
+{
+"id": "ARCC",
+"name": "Ares Capital",
+"url": "https://www.sec.gov/Archives/edgar/data/1287750/000162828026067383/arcc-20260930.htm",
+"filed": "2026-10-27"
+},
+{
+"id": "OBDC",
+"name": "Blue Owl Capital Corp",
+"url": "https://www.sec.gov/Archives/edgar/data/1655888/000165588826000069/obdc-20260930.htm",
+"filed": "2026-11-04"
+},
+{
+"id": "BXSL",
+"name": "Blackstone Secured Lending",
+"url": "https://www.sec.gov/Archives/edgar/data/1736035/000173603526000020/bxsl-20260930.htm",
+"filed": "2026-11-04"
+},
+{
+"id": "FSK",
+"name": "FS KKR Capital",
+"url": "https://www.sec.gov/Archives/edgar/data/1422183/000162828026070499/fsk-20260930.htm",
+"filed": "2026-11-05"
+},
+{
+"id": "GBDC",
+"name": "Golub Capital BDC",
+"url": "https://www.sec.gov/Archives/edgar/data/1476765/000147676526000085/gbdc-20260930.htm",
+"filed": "2026-11-17"
+},
+{
+"id": "TCPC",
+"name": "BlackRock TCP Capital",
+"url": "https://www.sec.gov/Archives/edgar/data/1370755/000119312526448640/tcpc-20260930.htm",
+"filed": "2026-11-05"
+},
+{
+"id": "GSBD",
+"name": "Goldman Sachs BDC",
+"url": "https://www.sec.gov/Archives/edgar/data/1572694/000119312526450076/gsbd-20260930.htm",
+"filed": "2026-11-05"
+},
+{
+"id": "MSDL",
+"name": "Morgan Stanley Direct Lending",
+"url": "https://www.sec.gov/Archives/edgar/data/1782524/000119312526449886/msdl-20260930.htm",
+"filed": "2026-11-05"
+},
+{
+"id": "OCSL",
+"name": "Oaktree Specialty Lending",
+"url": "https://www.sec.gov/Archives/edgar/data/1414932/000141493226000023/ocsl-20260930.htm",
+"filed": "2026-11-17"
+},
+{
+"id": "TSLX",
+"name": "Sixth Street Specialty Lending",
+"url": "https://www.sec.gov/Archives/edgar/data/1508655/000119312526445299/tslx-20260930.htm",
+"filed": "2026-11-03"
+},
+{
+"id": "NMFC",
+"name": "New Mountain Finance",
+"url": "https://www.sec.gov/Archives/edgar/data/1496099/000149609926000034/nmfc-20260930.htm",
+"filed": "2026-11-02"
+},
+{
+"id": "CGBD",
+"name": "Carlyle Secured Lending",
+"url": "https://www.sec.gov/Archives/edgar/data/1544206/000154420626000068/csl-20260930.htm",
+"filed": "2026-11-05"
+},
+{
+"id": "BBDC",
+"name": "Barings BDC",
+"url": "https://www.sec.gov/Archives/edgar/data/1379785/000137978526000040/bbdc-20260930.htm",
+"filed": "2026-11-05"
+},
+{
+"id": "MFIC",
+"name": "MidCap Financial",
+"url": "https://www.sec.gov/Archives/edgar/data/1278752/000119312526447829/mfic-20260930.htm",
+"filed": "2026-11-05"
+},
+{
+"id": "OTF",
+"name": "Blue Owl Technology Finance",
+"url": "https://www.sec.gov/Archives/edgar/data/1747777/000174777726000036/ortf-20260930.htm",
+"filed": "2026-11-04"
+},
+{
+"id": "BCRED",
+"name": "Blackstone Private Credit Fund",
+"url": "https://www.sec.gov/Archives/edgar/data/1803498/000180349826000063/bcred-20260930.htm",
+"filed": "2026-11-12"
+},
+{
+"id": "ADS",
+"name": "Apollo Debt Solutions BDC",
+"url": "https://www.sec.gov/Archives/edgar/data/1837532/000119312526449955/ck0001837532-20260930.htm",
+"filed": "2026-11-05"
+},
+{
+"id": "HLEND",
+"name": "HPS Corporate Lending Fund",
+"url": "https://www.sec.gov/Archives/edgar/data/1838126/000162828026073736/hps-20260930.htm",
+"filed": "2026-11-13"
+},
+{
+"id": "OCIC",
+"name": "Blue Owl Credit Income Corp",
+"url": "https://www.sec.gov/Archives/edgar/data/1812554/000181255426000060/orcic-20260930.htm",
+"filed": "2026-11-05"
+},
+{
+"id": "OTIC",
+"name": "Blue Owl Technology Income Corp",
+"url": "https://www.sec.gov/Archives/edgar/data/1869453/000186945326000066/ortic-20260930.htm",
+"filed": "2026-11-05"
+},
+{
+"id": "ASIF",
+"name": "Ares Strategic Income Fund",
+"url": "https://www.sec.gov/Archives/edgar/data/1918712/000162828026071717/asif-20260930.htm",
+"filed": "2026-11-06"
+},
+{
+"id": "NHPIF",
+"name": "North Haven Private Income Fund",
+"url": "https://www.sec.gov/Archives/edgar/data/1851322/000119312526455605/ck0001851322-20260930.htm",
+"filed": "2026-11-10"
+},
+{
+"id": "BDEBT",
+"name": "BlackRock Private Credit Fund",
+"url": "https://www.sec.gov/Archives/edgar/data/1902649/000119312526451070/ck0001902649-20260930.htm",
+"filed": "2026-11-06"
+},
+{
+"id": "GCRED",
+"name": "Golub Capital Private Credit Fund",
+"url": "https://www.sec.gov/Archives/edgar/data/1930087/000193008726000131/gcred-20260930.htm",
+"filed": "2026-11-20"
+},
+{
+"id": "KFIT",
+"name": "KKR FS Income Trust",
+"url": "https://www.sec.gov/Archives/edgar/data/1930679/000162828026073181/kfit-20260930.htm",
+"filed": "2026-11-12"
+}
+],
+"validation": [
+[
+"FSK",
+"Non-accruals at amortized cost",
+"6.4%",
+7.11
+],
+[
+"FSK",
+"Non-accruals at fair value",
+"3.4%",
+3.49
+],
+[
+"TCPC",
+"Non-accruals at cost",
+"14.2%",
+17.4
+],
+[
+"TCPC",
+"Non-accruals at fair value",
+"3.4%",
+3.52
+],
+[
+"GSBD",
+"Non-accruals at amortized cost",
+"7.3%",
+7.98
+],
+[
+"GSBD",
+"Non-accruals at fair value",
+"4.2%",
+4.8
+],
+[
+"ARCC",
+"Non-accruals at cost (incl. equity)",
+"2.4%",
+3.11
+]
+]
+}
