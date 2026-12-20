@@ -30,8 +30,10 @@ def secret(k, default=None):
         return default
 
 
-if not secret("ADMIN_PASSWORD") or not secret("GH_TOKEN") or not secret("GH_REPO"):
-    st.error("Mancano i secrets ADMIN_PASSWORD, GH_TOKEN e GH_REPO. Aggiungili in Settings > Secrets dell'app.")
+_missing = [k for k in ("ADMIN_PASSWORD", "GH_TOKEN", "GH_REPO") if not secret(k)]
+if _missing:
+    st.error("Manca" + ("no" if len(_missing) > 1 else "") + " nei secrets: " + ", ".join(_missing)
+             + ". Aggiungili da Manage app > Settings > Secrets (formato: NOME = \"valore\"), poi salva e attendi un minuto.")
     st.stop()
 
 if not st.session_state.get("ok"):
