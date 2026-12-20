@@ -172,14 +172,23 @@ with tab[0]:
     if a.button("Aggiorna dati di mercato", type="primary", width="stretch",
                 help="Treasury 10 anni, Fed funds, SOFR, spread high yield. Circa 1 minuto."):
         ok, t = dispatch("market")
-        st.success("Avviato. Il sito si aggiorna in 1-2 minuti.") if ok else st.error(t)
+        if ok:
+            st.success("Avviato. Il sito si aggiorna in 1-2 minuti.")
+        else:
+            st.error(t)
     if b.button("Aggiorna loan tape (SEC)", width="stretch",
                 help="Scarica gli ultimi 10-Q/10-K dalla SEC e ricalcola tutto. 10-20 minuti. Ha senso dopo le trimestrali."):
         ok, t = dispatch("loantape")
-        st.success("Avviato. Richiede 10-20 minuti.") if ok else st.error(t)
+        if ok:
+            st.success("Avviato. Richiede 10-20 minuti.")
+        else:
+            st.error(t)
     if c.button("Ricostruisci il sito", width="stretch", help="Solo ricostruzione della pagina dai dati attuali."):
         ok, t = dispatch("build")
-        st.success("Avviato.") if ok else st.error(t)
+        if ok:
+            st.success("Avviato.")
+        else:
+            st.error(t)
     st.subheader("Ultime esecuzioni")
     rr = runs()
     if rr:
