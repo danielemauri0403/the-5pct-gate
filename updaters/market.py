@@ -29,7 +29,8 @@ def log(*a):
     print(*a, flush=True)
 
 
-def http(url, tries=3):
+def http(url, tries=4):
+    time.sleep(4)                       # FRED rate-limits bursts of requests from shared cloud IPs
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/csv,application/json,*/*"})
@@ -37,7 +38,7 @@ def http(url, tries=3):
                 return r.read().decode("utf-8", "replace")
         except Exception as e:  # noqa: BLE001
             log(f"  retry {i + 1}/{tries} {url[:90]}: {e}")
-            time.sleep(3 + 4 * i)
+            time.sleep(8 + 12 * i)
     return None
 
 
