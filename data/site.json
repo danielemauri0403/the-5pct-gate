@@ -7,7 +7,7 @@
     "version": "1.3",
     "author": "Daniele Mauri",
     "author_note": "Research and monitoring by Daniele Mauri. The stress index extends the Liquidity & Leverage Fragility Index (LLFI) built with Edoardo Birondi and Francesco Manzi (April 2026).",
-    "market_as_of": "2026-12-21"
+    "market_as_of": "2026-12-22"
   },
   "headline": {
     "kicker": "Latest: Q3 filings and the Q4 tender window, 25 November 2026",
@@ -47,19 +47,19 @@
     },
     {
       "label": "10-year Treasury",
-      "value": "4.98%",
-      "sub": "18 Dec; end-Nov 4.93%, end-Sept 5.29%",
+      "value": "5.02%",
+      "sub": "21 Dec; end-Nov 4.93%, end-Sept 5.29%",
       "tone": "warn",
       "src": "https://fred.stlouisfed.org/series/DGS10",
-      "date": "2026-12-18"
+      "date": "2026-12-21"
     },
     {
       "label": "US high-yield spread",
-      "value": "3.65%",
-      "sub": "ICE BofA OAS, 18 Dec; 3.47% a month earlier; yield 8.45%",
+      "value": "3.57%",
+      "sub": "ICE BofA OAS, 21 Dec; 3.76% a month earlier; yield 8.41%",
       "tone": "warn",
       "src": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-      "date": "2026-12-18"
+      "date": "2026-12-21"
     }
   ],
   "index": {
@@ -175,13 +175,13 @@
         "A": 13.36,
         "B": 100,
         "C": 6.2,
-        "D": 4.98,
+        "D": 5.02,
         "provisional": true,
         "flags": {
           "A": "carried from Q3 until Q4 tenders report",
           "B": "carried from Q3 until Q4 tenders report",
           "C": "Fitch, Oct 2026 reading",
-          "D": "18 Dec"
+          "D": "21 Dec"
         }
       }
     ],
@@ -375,7 +375,7 @@
           4.25
         ],
         [
-          "2026-12-21",
+          "2026-12-22",
           4.25
         ]
       ],
@@ -510,8 +510,8 @@
           4.93
         ],
         [
-          "2026-12-18",
-          4.98
+          "2026-12-21",
+          5.02
         ]
       ],
       "src": [
@@ -606,7 +606,7 @@
     },
     {
       "signal": "10-year Treasury yield",
-      "latest": "4.98% (18 Dec); end-Nov 4.93%",
+      "latest": "5.02% (21 Dec); end-Nov 4.93%",
       "trigger": "Above 5.25%",
       "status": "watch",
       "why": "Opportunity cost for wealth investors; sponsor equity cushions shrink."
@@ -620,7 +620,7 @@
     },
     {
       "signal": "Public high-yield spread",
-      "latest": "3.65% OAS (18 Dec); yield 8.45%",
+      "latest": "3.57% OAS (21 Dec); yield 8.41%",
       "trigger": "Above 4.5%",
       "status": "watch",
       "why": "The test of contagion: so far public credit is not pricing a private credit crisis."
@@ -727,7 +727,7 @@
     }
   ],
   "market": {
-    "sofr": 4.18,
-    "sofr_date": "2026-12-18"
+    "sofr": 4.17,
+    "sofr_date": "2026-12-21"
   }
 }
