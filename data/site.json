@@ -7,7 +7,7 @@
     "version": "1.3",
     "author": "Daniele Mauri",
     "author_note": "Research and monitoring by Daniele Mauri. The stress index extends the Liquidity & Leverage Fragility Index (LLFI) built with Edoardo Birondi and Francesco Manzi (April 2026).",
-    "market_as_of": "2026-12-24"
+    "market_as_of": "2026-12-25"
   },
   "headline": {
     "kicker": "Latest: Q3 filings and the Q4 tender window, 25 November 2026",
@@ -375,7 +375,7 @@
           4.25
         ],
         [
-          "2026-12-24",
+          "2026-12-25",
           4.25
         ]
       ],
